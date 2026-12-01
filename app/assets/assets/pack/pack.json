@@ -13,7 +13,7 @@
     "ru": "Еда"
    },
    "age_min": 24,
-   "age_max": 108,
+   "age_max": 96,
    "order": 1
   },
   {
@@ -40,17 +40,8 @@
     "ru": "Признаки"
    },
    "age_min": 24,
-   "age_max": 180,
+   "age_max": 144,
    "order": 4
-  },
-  {
-   "id": "clothes",
-   "title": {
-    "ru": "Одежда"
-   },
-   "age_min": 36,
-   "age_max": 168,
-   "order": 5
   },
   {
    "id": "household",
@@ -59,7 +50,7 @@
    },
    "age_min": 24,
    "age_max": 108,
-   "order": 6
+   "order": 5
   },
   {
    "id": "body",
@@ -67,8 +58,8 @@
     "ru": "Тело"
    },
    "age_min": 24,
-   "age_max": 96,
-   "order": 7
+   "age_max": 180,
+   "order": 6
   },
   {
    "id": "toys_games",
@@ -77,25 +68,16 @@
    },
    "age_min": 24,
    "age_max": 180,
+   "order": 7
+  },
+  {
+   "id": "clothes",
+   "title": {
+    "ru": "Одежда"
+   },
+   "age_min": 36,
+   "age_max": 168,
    "order": 8
-  },
-  {
-   "id": "dishes",
-   "title": {
-    "ru": "Блюда"
-   },
-   "age_min": 24,
-   "age_max": 96,
-   "order": 9
-  },
-  {
-   "id": "feelings",
-   "title": {
-    "ru": "Чувства"
-   },
-   "age_min": 12,
-   "age_max": 72,
-   "order": 10
   },
   {
    "id": "transport",
@@ -104,6 +86,24 @@
    },
    "age_min": 24,
    "age_max": 108,
+   "order": 9
+  },
+  {
+   "id": "tableware",
+   "title": {
+    "ru": "tableware"
+   },
+   "age_min": 24,
+   "age_max": 96,
+   "order": 10
+  },
+  {
+   "id": "feelings",
+   "title": {
+    "ru": "Чувства"
+   },
+   "age_min": 12,
+   "age_max": 72,
    "order": 11
   },
   {
@@ -116,22 +116,31 @@
    "order": 12
   },
   {
+   "id": "drinks",
+   "title": {
+    "ru": "drinks"
+   },
+   "age_min": 24,
+   "age_max": 84,
+   "order": 13
+  },
+  {
    "id": "colors",
    "title": {
     "ru": "Цвета"
    },
    "age_min": 24,
    "age_max": 120,
-   "order": 13
+   "order": 14
   },
   {
-   "id": "places",
+   "id": "birds",
    "title": {
-    "ru": "Места"
+    "ru": "birds"
    },
    "age_min": 24,
-   "age_max": 108,
-   "order": 14
+   "age_max": 84,
+   "order": 15
   },
   {
    "id": "family",
@@ -139,17 +148,26 @@
     "ru": "Семья"
    },
    "age_min": 24,
-   "age_max": 84,
-   "order": 15
+   "age_max": 96,
+   "order": 16
   },
   {
-   "id": "core_verbs",
+   "id": "places",
    "title": {
-    "ru": "Главные глаголы"
+    "ru": "Места"
    },
    "age_min": 24,
-   "age_max": 60,
-   "order": 16
+   "age_max": 96,
+   "order": 17
+  },
+  {
+   "id": "health_routines",
+   "title": {
+    "ru": "Режим дня"
+   },
+   "age_min": 24,
+   "age_max": 84,
+   "order": 18
   },
   {
    "id": "pronouns_questions",
@@ -158,16 +176,16 @@
    },
    "age_min": 24,
    "age_max": 84,
-   "order": 17
+   "order": 19
   },
   {
-   "id": "numbers_shapes",
+   "id": "headwear",
    "title": {
-    "ru": "Числа и формы"
+    "ru": "headwear"
    },
-   "age_min": 24,
-   "age_max": 96,
-   "order": 18
+   "age_min": 36,
+   "age_max": 132,
+   "order": 20
   },
   {
    "id": "prepositions_quantity",
@@ -176,7 +194,25 @@
    },
    "age_min": 24,
    "age_max": 72,
-   "order": 19
+   "order": 21
+  },
+  {
+   "id": "numbers_shapes",
+   "title": {
+    "ru": "Числа и формы"
+   },
+   "age_min": 24,
+   "age_max": 96,
+   "order": 22
+  },
+  {
+   "id": "core_verbs",
+   "title": {
+    "ru": "Главные глаголы"
+   },
+   "age_min": 24,
+   "age_max": 60,
+   "order": 23
   },
   {
    "id": "time",
@@ -185,16 +221,16 @@
    },
    "age_min": 24,
    "age_max": 84,
-   "order": 20
+   "order": 24
   },
   {
-   "id": "health_routines",
+   "id": "shoes",
    "title": {
-    "ru": "Режим дня"
+    "ru": "shoes"
    },
-   "age_min": 24,
-   "age_max": 48,
-   "order": 21
+   "age_min": 48,
+   "age_max": 96,
+   "order": 25
   },
   {
    "id": "outside",
@@ -203,7 +239,16 @@
    },
    "age_min": 24,
    "age_max": 156,
-   "order": 22
+   "order": 26
+  },
+  {
+   "id": "desserts",
+   "title": {
+    "ru": "desserts"
+   },
+   "age_min": 24,
+   "age_max": 108,
+   "order": 27
   },
   {
    "id": "people",
@@ -212,7 +257,7 @@
    },
    "age_min": 24,
    "age_max": 144,
-   "order": 23
+   "order": 28
   },
   {
    "id": "health",
@@ -221,7 +266,16 @@
    },
    "age_min": 48,
    "age_max": 108,
-   "order": 24
+   "order": 29
+  },
+  {
+   "id": "insects",
+   "title": {
+    "ru": "insects"
+   },
+   "age_min": 24,
+   "age_max": 60,
+   "order": 30
   },
   {
    "id": "sport",
@@ -230,7 +284,7 @@
    },
    "age_min": 96,
    "age_max": 168,
-   "order": 25
+   "order": 31
   },
   {
    "id": "school",
@@ -238,17 +292,17 @@
     "ru": "Школа"
    },
    "age_min": 36,
-   "age_max": 72,
-   "order": 26
+   "age_max": 96,
+   "order": 32
   },
   {
-   "id": "social",
+   "id": "dishes",
    "title": {
-    "ru": "Общение"
+    "ru": "Блюда"
    },
-   "age_min": 36,
-   "age_max": 72,
-   "order": 27
+   "age_min": 24,
+   "age_max": 60,
+   "order": 33
   }
  ],
  "cards": [
@@ -366,7 +420,7 @@
   },
   {
    "id": "bird",
-   "section": "animals",
+   "section": "birds",
    "order": 1,
    "image": "images/bird.webp",
    "text": {
@@ -465,7 +519,7 @@
   {
    "id": "cat",
    "section": "animals",
-   "order": 2,
+   "order": 1,
    "image": "images/cat.webp",
    "text": {
     "ru": "кошка"
@@ -506,7 +560,7 @@
   },
   {
    "id": "cup",
-   "section": "dishes",
+   "section": "tableware",
    "order": 1,
    "image": "images/cup.webp",
    "text": {
@@ -549,7 +603,7 @@
   {
    "id": "dog",
    "section": "animals",
-   "order": 3,
+   "order": 2,
    "image": "images/dog.webp",
    "text": {
     "ru": "собака"
@@ -660,7 +714,7 @@
   },
   {
    "id": "fork",
-   "section": "dishes",
+   "section": "tableware",
    "order": 2,
    "image": "images/fork.webp",
    "text": {
@@ -786,7 +840,7 @@
   },
   {
    "id": "hat",
-   "section": "clothes",
+   "section": "headwear",
    "order": 1,
    "image": "images/hat.webp",
    "text": {
@@ -885,7 +939,7 @@
   {
    "id": "jacket",
    "section": "clothes",
-   "order": 2,
+   "order": 1,
    "image": "images/jacket.webp",
    "text": {
     "ru": "куртка"
@@ -898,8 +952,8 @@
   },
   {
    "id": "juice",
-   "section": "food",
-   "order": 5,
+   "section": "drinks",
+   "order": 1,
    "image": "images/juice.webp",
    "text": {
     "ru": "сок"
@@ -954,8 +1008,8 @@
   },
   {
    "id": "me",
-   "section": "family",
-   "order": 6,
+   "section": "pronouns_questions",
+   "order": 1,
    "image": "images/me.webp",
    "text": {
     "ru": "я"
@@ -968,8 +1022,8 @@
   },
   {
    "id": "milk",
-   "section": "food",
-   "order": 6,
+   "section": "drinks",
+   "order": 2,
    "image": "images/milk.webp",
    "text": {
     "ru": "молоко"
@@ -983,7 +1037,7 @@
   {
    "id": "mom",
    "section": "family",
-   "order": 7,
+   "order": 6,
    "image": "images/mom.webp",
    "text": {
     "ru": "мама"
@@ -1025,7 +1079,7 @@
   {
    "id": "my",
    "section": "pronouns_questions",
-   "order": 1,
+   "order": 2,
    "image": "images/my.webp",
    "text": {
     "ru": "мой"
@@ -1062,20 +1116,6 @@
     "ru": "audio/ru/n2.mp3"
    },
    "pos": "adj",
-   "prio": 1
-  },
-  {
-   "id": "need",
-   "section": "core_verbs",
-   "order": 4,
-   "image": "images/need.webp",
-   "text": {
-    "ru": "нужно"
-   },
-   "audio": {
-    "ru": "audio/ru/need.mp3"
-   },
-   "pos": "v",
    "prio": 1
   },
   {
@@ -1150,7 +1190,7 @@
   },
   {
    "id": "plate",
-   "section": "dishes",
+   "section": "tableware",
    "order": 3,
    "image": "images/plate.webp",
    "text": {
@@ -1179,7 +1219,7 @@
   {
    "id": "porridge",
    "section": "food",
-   "order": 7,
+   "order": 5,
    "image": "images/porridge.webp",
    "text": {
     "ru": "каша"
@@ -1220,8 +1260,8 @@
   },
   {
    "id": "shoes",
-   "section": "clothes",
-   "order": 3,
+   "section": "shoes",
+   "order": 1,
    "image": "images/shoes.webp",
    "text": {
     "ru": "ботинки"
@@ -1262,8 +1302,8 @@
   },
   {
    "id": "soap",
-   "section": "household",
-   "order": 5,
+   "section": "health_routines",
+   "order": 1,
    "image": "images/soap.webp",
    "text": {
     "ru": "мыло"
@@ -1277,7 +1317,7 @@
   {
    "id": "socks",
    "section": "clothes",
-   "order": 4,
+   "order": 2,
    "image": "images/socks.webp",
    "text": {
     "ru": "носки"
@@ -1291,7 +1331,7 @@
   {
    "id": "soup",
    "section": "food",
-   "order": 8,
+   "order": 6,
    "image": "images/soup.webp",
    "text": {
     "ru": "суп"
@@ -1304,7 +1344,7 @@
   },
   {
    "id": "spoon",
-   "section": "dishes",
+   "section": "tableware",
    "order": 4,
    "image": "images/spoon.webp",
    "text": {
@@ -1317,23 +1357,9 @@
    "prio": 1
   },
   {
-   "id": "stop",
-   "section": "core_verbs",
-   "order": 5,
-   "image": "images/stop.webp",
-   "text": {
-    "ru": "стоп"
-   },
-   "audio": {
-    "ru": "audio/ru/stop.mp3"
-   },
-   "pos": "v",
-   "prio": 1
-  },
-  {
    "id": "t_shirt",
    "section": "clothes",
-   "order": 5,
+   "order": 3,
    "image": "images/t_shirt.webp",
    "text": {
     "ru": "футболка"
@@ -1389,7 +1415,7 @@
   {
    "id": "this",
    "section": "pronouns_questions",
-   "order": 2,
+   "order": 3,
    "image": "images/this.webp",
    "text": {
     "ru": "это"
@@ -1403,7 +1429,7 @@
   {
    "id": "toilet",
    "section": "household",
-   "order": 6,
+   "order": 5,
    "image": "images/toilet.webp",
    "text": {
     "ru": "туалет"
@@ -1417,7 +1443,7 @@
   {
    "id": "toilet_go",
    "section": "health_routines",
-   "order": 1,
+   "order": 2,
    "image": "images/toilet_go.webp",
    "text": {
     "ru": "хочу в туалет"
@@ -1425,13 +1451,13 @@
    "audio": {
     "ru": "audio/ru/toilet_go.mp3"
    },
-   "pos": "v",
+   "pos": "phrase",
    "prio": 1
   },
   {
    "id": "toothbrush",
-   "section": "household",
-   "order": 7,
+   "section": "health_routines",
+   "order": 3,
    "image": "images/toothbrush.webp",
    "text": {
     "ru": "зубная щётка"
@@ -1444,8 +1470,8 @@
   },
   {
    "id": "towel",
-   "section": "household",
-   "order": 8,
+   "section": "health_routines",
+   "order": 4,
    "image": "images/towel.webp",
    "text": {
     "ru": "полотенце"
@@ -1459,7 +1485,7 @@
   {
    "id": "toy",
    "section": "household",
-   "order": 9,
+   "order": 6,
    "image": "images/toy.webp",
    "text": {
     "ru": "игрушка"
@@ -1473,7 +1499,7 @@
   {
    "id": "trousers",
    "section": "clothes",
-   "order": 6,
+   "order": 4,
    "image": "images/trousers.webp",
    "text": {
     "ru": "штаны"
@@ -1529,7 +1555,7 @@
   {
    "id": "wash_hands",
    "section": "health_routines",
-   "order": 2,
+   "order": 5,
    "image": "images/wash_hands.webp",
    "text": {
     "ru": "мыть руки"
@@ -1542,8 +1568,8 @@
   },
   {
    "id": "water",
-   "section": "food",
-   "order": 9,
+   "section": "drinks",
+   "order": 3,
    "image": "images/water.webp",
    "text": {
     "ru": "вода"
@@ -1557,7 +1583,7 @@
   {
    "id": "what",
    "section": "pronouns_questions",
-   "order": 3,
+   "order": 4,
    "image": "images/what.webp",
    "text": {
     "ru": "что"
@@ -1571,7 +1597,7 @@
   {
    "id": "where",
    "section": "pronouns_questions",
-   "order": 4,
+   "order": 5,
    "image": "images/where.webp",
    "text": {
     "ru": "где"
@@ -1585,7 +1611,7 @@
   {
    "id": "who",
    "section": "pronouns_questions",
-   "order": 5,
+   "order": 6,
    "image": "images/who.webp",
    "text": {
     "ru": "кто"
@@ -1625,6 +1651,20 @@
    "prio": 1
   },
   {
+   "id": "acorn",
+   "section": "outside",
+   "order": 1,
+   "image": "images/acorn.webp",
+   "text": {
+    "ru": "жёлудь"
+   },
+   "audio": {
+    "ru": "audio/ru/acorn.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "aeroplane",
    "section": "transport",
    "order": 3,
@@ -1640,8 +1680,8 @@
   },
   {
    "id": "ant",
-   "section": "animals",
-   "order": 4,
+   "section": "insects",
+   "order": 1,
    "image": "images/ant.webp",
    "text": {
     "ru": "муравей"
@@ -1655,7 +1695,7 @@
   {
    "id": "ant_eater",
    "section": "animals",
-   "order": 5,
+   "order": 3,
    "image": "images/ant_eater.webp",
    "text": {
     "ru": "муравьед"
@@ -1669,7 +1709,7 @@
   {
    "id": "antelope",
    "section": "animals",
-   "order": 6,
+   "order": 4,
    "image": "images/antelope.webp",
    "text": {
     "ru": "антилопа"
@@ -1682,8 +1722,8 @@
   },
   {
    "id": "apple_juice",
-   "section": "food",
-   "order": 10,
+   "section": "drinks",
+   "order": 4,
    "image": "images/apple_juice.webp",
    "text": {
     "ru": "яблочный сок"
@@ -1695,9 +1735,23 @@
    "prio": 2
   },
   {
+   "id": "apricot",
+   "section": "food",
+   "order": 7,
+   "image": "images/apricot.webp",
+   "text": {
+    "ru": "абрикос"
+   },
+   "audio": {
+    "ru": "audio/ru/apricot.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "apron",
    "section": "household",
-   "order": 10,
+   "order": 7,
    "image": "images/apron.webp",
    "text": {
     "ru": "фартук"
@@ -1723,23 +1777,9 @@
    "prio": 2
   },
   {
-   "id": "asparagus",
-   "section": "food",
-   "order": 11,
-   "image": "images/asparagus.webp",
-   "text": {
-    "ru": "спаржа"
-   },
-   "audio": {
-    "ru": "audio/ru/asparagus.mp3"
-   },
-   "pos": "n",
-   "prio": 2
-  },
-  {
    "id": "aubergine",
    "section": "food",
-   "order": 12,
+   "order": 8,
    "image": "images/aubergine.webp",
    "text": {
     "ru": "баклажан"
@@ -1761,13 +1801,13 @@
    "audio": {
     "ru": "audio/ru/autumn.mp3"
    },
-   "pos": "adv",
+   "pos": "n",
    "prio": 2
   },
   {
    "id": "avocado",
    "section": "food",
-   "order": 13,
+   "order": 9,
    "image": "images/avocado.webp",
    "text": {
     "ru": "авокадо"
@@ -1781,7 +1821,7 @@
   {
    "id": "bacon",
    "section": "food",
-   "order": 14,
+   "order": 10,
    "image": "images/bacon.webp",
    "text": {
     "ru": "бекон"
@@ -1809,7 +1849,7 @@
   {
    "id": "bagel",
    "section": "food",
-   "order": 15,
+   "order": 11,
    "image": "images/bagel.webp",
    "text": {
     "ru": "бублик"
@@ -1823,7 +1863,7 @@
   {
    "id": "basket",
    "section": "household",
-   "order": 11,
+   "order": 8,
    "image": "images/basket.webp",
    "text": {
     "ru": "корзина"
@@ -1836,7 +1876,7 @@
   },
   {
    "id": "beanbag",
-   "section": "toys_games",
+   "section": "furniture",
    "order": 4,
    "image": "images/beanbag.webp",
    "text": {
@@ -1851,7 +1891,7 @@
   {
    "id": "bear",
    "section": "animals",
-   "order": 7,
+   "order": 5,
    "image": "images/bear.webp",
    "text": {
     "ru": "медведь"
@@ -1865,7 +1905,7 @@
   {
    "id": "beef",
    "section": "food",
-   "order": 16,
+   "order": 12,
    "image": "images/beef.webp",
    "text": {
     "ru": "говядина"
@@ -1878,8 +1918,8 @@
   },
   {
    "id": "beetle",
-   "section": "animals",
-   "order": 8,
+   "section": "insects",
+   "order": 2,
    "image": "images/beetle.webp",
    "text": {
     "ru": "жук"
@@ -1893,7 +1933,7 @@
   {
    "id": "beetroot",
    "section": "food",
-   "order": 17,
+   "order": 13,
    "image": "images/beetroot.webp",
    "text": {
     "ru": "свёкла"
@@ -1907,7 +1947,7 @@
   {
    "id": "bikini",
    "section": "clothes",
-   "order": 7,
+   "order": 5,
    "image": "images/bikini.webp",
    "text": {
     "ru": "бикини"
@@ -1921,7 +1961,7 @@
   {
    "id": "bingo",
    "section": "toys_games",
-   "order": 5,
+   "order": 4,
    "image": "images/bingo.webp",
    "text": {
     "ru": "бинго"
@@ -1949,7 +1989,7 @@
   {
    "id": "blouse",
    "section": "clothes",
-   "order": 8,
+   "order": 6,
    "image": "images/blouse.webp",
    "text": {
     "ru": "блузка"
@@ -1977,7 +2017,7 @@
   {
    "id": "book_shelf",
    "section": "furniture",
-   "order": 4,
+   "order": 5,
    "image": "images/book_shelf.webp",
    "text": {
     "ru": "книжная полка"
@@ -1991,7 +2031,7 @@
   {
    "id": "bookcase",
    "section": "furniture",
-   "order": 5,
+   "order": 6,
    "image": "images/bookcase.webp",
    "text": {
     "ru": "книжный шкаф"
@@ -2019,7 +2059,7 @@
   {
    "id": "bow",
    "section": "clothes",
-   "order": 9,
+   "order": 7,
    "image": "images/bow.webp",
    "text": {
     "ru": "бант"
@@ -2033,7 +2073,7 @@
   {
    "id": "bow_tie",
    "section": "clothes",
-   "order": 10,
+   "order": 8,
    "image": "images/bow_tie.webp",
    "text": {
     "ru": "галстук-бабочка"
@@ -2047,7 +2087,7 @@
   {
    "id": "bra",
    "section": "clothes",
-   "order": 11,
+   "order": 9,
    "image": "images/bra.webp",
    "text": {
     "ru": "бюстгальтер"
@@ -2061,7 +2101,7 @@
   {
    "id": "bricks",
    "section": "toys_games",
-   "order": 6,
+   "order": 5,
    "image": "images/bricks.webp",
    "text": {
     "ru": "кирпичи"
@@ -2075,7 +2115,7 @@
   {
    "id": "brie_cheese",
    "section": "food",
-   "order": 18,
+   "order": 14,
    "image": "images/brie_cheese.webp",
    "text": {
     "ru": "сыр бри"
@@ -2103,7 +2143,7 @@
   {
    "id": "bush",
    "section": "outside",
-   "order": 1,
+   "order": 2,
    "image": "images/bush.webp",
    "text": {
     "ru": "куст"
@@ -2131,7 +2171,7 @@
   {
    "id": "cabbage",
    "section": "food",
-   "order": 19,
+   "order": 15,
    "image": "images/cabbage.webp",
    "text": {
     "ru": "капуста"
@@ -2145,7 +2185,7 @@
   {
    "id": "cactus",
    "section": "outside",
-   "order": 2,
+   "order": 3,
    "image": "images/cactus.webp",
    "text": {
     "ru": "кактус"
@@ -2158,8 +2198,8 @@
   },
   {
    "id": "cake_slice",
-   "section": "food",
-   "order": 20,
+   "section": "desserts",
+   "order": 1,
    "image": "images/cake_slice.webp",
    "text": {
     "ru": "кусочек торта"
@@ -2173,7 +2213,7 @@
   {
    "id": "camel",
    "section": "animals",
-   "order": 9,
+   "order": 6,
    "image": "images/camel.webp",
    "text": {
     "ru": "верблюд"
@@ -2187,7 +2227,7 @@
   {
    "id": "camera",
    "section": "household",
-   "order": 12,
+   "order": 9,
    "image": "images/camera.webp",
    "text": {
     "ru": "камера"
@@ -2200,8 +2240,8 @@
   },
   {
    "id": "candy_cane",
-   "section": "food",
-   "order": 21,
+   "section": "desserts",
+   "order": 2,
    "image": "images/candy_cane.webp",
    "text": {
     "ru": "леденец"
@@ -2213,9 +2253,37 @@
    "prio": 2
   },
   {
+   "id": "canoe",
+   "section": "transport",
+   "order": 4,
+   "image": "images/canoe.webp",
+   "text": {
+    "ru": "каноэ"
+   },
+   "audio": {
+    "ru": "audio/ru/canoe.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
+   "id": "carrot",
+   "section": "food",
+   "order": 16,
+   "image": "images/carrot.webp",
+   "text": {
+    "ru": "морковь"
+   },
+   "audio": {
+    "ru": "audio/ru/carrot.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "carrot_soup",
    "section": "food",
-   "order": 22,
+   "order": 17,
    "image": "images/carrot_soup.webp",
    "text": {
     "ru": "морковный суп"
@@ -2229,7 +2297,7 @@
   {
    "id": "cashew",
    "section": "food",
-   "order": 23,
+   "order": 18,
    "image": "images/cashew.webp",
    "text": {
     "ru": "кешью"
@@ -2243,7 +2311,7 @@
   {
    "id": "chandelier",
    "section": "household",
-   "order": 13,
+   "order": 10,
    "image": "images/chandelier.webp",
    "text": {
     "ru": "люстра"
@@ -2257,7 +2325,7 @@
   {
    "id": "charge",
    "section": "household",
-   "order": 14,
+   "order": 11,
    "image": "images/charge.webp",
    "text": {
     "ru": "заряд"
@@ -2271,7 +2339,7 @@
   {
    "id": "cheese",
    "section": "food",
-   "order": 24,
+   "order": 19,
    "image": "images/cheese.webp",
    "text": {
     "ru": "сыр"
@@ -2285,7 +2353,7 @@
   {
    "id": "cheetah",
    "section": "animals",
-   "order": 10,
+   "order": 7,
    "image": "images/cheetah.webp",
    "text": {
     "ru": "гепард"
@@ -2299,7 +2367,7 @@
   {
    "id": "cherry",
    "section": "food",
-   "order": 25,
+   "order": 20,
    "image": "images/cherry.webp",
    "text": {
     "ru": "вишня"
@@ -2313,7 +2381,7 @@
   {
    "id": "chicken_soup",
    "section": "food",
-   "order": 26,
+   "order": 21,
    "image": "images/chicken_soup.webp",
    "text": {
     "ru": "куриный суп"
@@ -2325,9 +2393,23 @@
    "prio": 2
   },
   {
-   "id": "chocolate",
+   "id": "chips",
    "section": "food",
-   "order": 27,
+   "order": 22,
+   "image": "images/chips.webp",
+   "text": {
+    "ru": "чипсы"
+   },
+   "audio": {
+    "ru": "audio/ru/chips.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
+   "id": "chocolate",
+   "section": "desserts",
+   "order": 3,
    "image": "images/chocolate.webp",
    "text": {
     "ru": "шоколад"
@@ -2340,8 +2422,8 @@
   },
   {
    "id": "chocolate_chip_biscuit",
-   "section": "food",
-   "order": 28,
+   "section": "desserts",
+   "order": 4,
    "image": "images/chocolate_chip_biscuit.webp",
    "text": {
     "ru": "шоколадное печенье"
@@ -2405,13 +2487,13 @@
    "audio": {
     "ru": "audio/ru/clothes_neat.mp3"
    },
-   "pos": "adj",
+   "pos": "n",
    "prio": 2
   },
   {
    "id": "cloudy",
-   "section": "outside",
-   "order": 3,
+   "section": "descriptors",
+   "order": 12,
    "image": "images/cloudy.webp",
    "text": {
     "ru": "облачно"
@@ -2419,13 +2501,13 @@
    "audio": {
     "ru": "audio/ru/cloudy.mp3"
    },
-   "pos": "n",
+   "pos": "adv",
    "prio": 2
   },
   {
    "id": "coffee",
-   "section": "food",
-   "order": 29,
+   "section": "drinks",
+   "order": 5,
    "image": "images/coffee.webp",
    "text": {
     "ru": "кофе"
@@ -2439,7 +2521,7 @@
   {
    "id": "coffee_table",
    "section": "furniture",
-   "order": 6,
+   "order": 7,
    "image": "images/coffee_table.webp",
    "text": {
     "ru": "кофейный столик"
@@ -2461,13 +2543,13 @@
    "audio": {
     "ru": "audio/ru/colour.mp3"
    },
-   "pos": "adj",
+   "pos": "n",
    "prio": 2
   },
   {
    "id": "colouring_book",
    "section": "toys_games",
-   "order": 7,
+   "order": 6,
    "image": "images/colouring_book.webp",
    "text": {
     "ru": "книжка-раскраска"
@@ -2481,7 +2563,7 @@
   {
    "id": "corner_cabinet",
    "section": "furniture",
-   "order": 7,
+   "order": 8,
    "image": "images/corner_cabinet.webp",
    "text": {
     "ru": "угловой шкаф"
@@ -2495,7 +2577,7 @@
   {
    "id": "correct",
    "section": "descriptors",
-   "order": 12,
+   "order": 13,
    "image": "images/correct.webp",
    "text": {
     "ru": "верно"
@@ -2509,7 +2591,7 @@
   {
    "id": "cow",
    "section": "animals",
-   "order": 11,
+   "order": 8,
    "image": "images/cow.webp",
    "text": {
     "ru": "корова"
@@ -2522,8 +2604,8 @@
   },
   {
    "id": "cranberry_juice",
-   "section": "food",
-   "order": 30,
+   "section": "drinks",
+   "order": 6,
    "image": "images/cranberry_juice.webp",
    "text": {
     "ru": "клюквенный сок"
@@ -2550,8 +2632,8 @@
   },
   {
    "id": "cream",
-   "section": "food",
-   "order": 31,
+   "section": "desserts",
+   "order": 5,
    "image": "images/cream.webp",
    "text": {
     "ru": "крем"
@@ -2579,7 +2661,7 @@
   {
    "id": "creme_fraiche",
    "section": "food",
-   "order": 32,
+   "order": 23,
    "image": "images/creme_fraiche.webp",
    "text": {
     "ru": "сметана"
@@ -2593,7 +2675,7 @@
   {
    "id": "crocodile",
    "section": "animals",
-   "order": 12,
+   "order": 9,
    "image": "images/crocodile.webp",
    "text": {
     "ru": "крокодил"
@@ -2606,8 +2688,8 @@
   },
   {
    "id": "croissant",
-   "section": "food",
-   "order": 33,
+   "section": "desserts",
+   "order": 6,
    "image": "images/croissant.webp",
    "text": {
     "ru": "круассан"
@@ -2620,8 +2702,8 @@
   },
   {
    "id": "crown",
-   "section": "clothes",
-   "order": 12,
+   "section": "headwear",
+   "order": 2,
    "image": "images/crown.webp",
    "text": {
     "ru": "корона"
@@ -2635,7 +2717,7 @@
   {
    "id": "cucumber",
    "section": "food",
-   "order": 34,
+   "order": 24,
    "image": "images/cucumber.webp",
    "text": {
     "ru": "огурец"
@@ -2648,8 +2730,8 @@
   },
   {
    "id": "curly",
-   "section": "numbers_shapes",
-   "order": 3,
+   "section": "descriptors",
+   "order": 14,
    "image": "images/curly.webp",
    "text": {
     "ru": "вьющийся"
@@ -2657,13 +2739,13 @@
    "audio": {
     "ru": "audio/ru/curly.mp3"
    },
-   "pos": "n",
+   "pos": "adj",
    "prio": 2
   },
   {
    "id": "curry",
    "section": "food",
-   "order": 35,
+   "order": 25,
    "image": "images/curry.webp",
    "text": {
     "ru": "карри"
@@ -2677,7 +2759,7 @@
   {
    "id": "curtains",
    "section": "household",
-   "order": 15,
+   "order": 12,
    "image": "images/curtains.webp",
    "text": {
     "ru": "шторы"
@@ -2719,7 +2801,7 @@
   {
    "id": "darts",
    "section": "toys_games",
-   "order": 8,
+   "order": 7,
    "image": "images/darts.webp",
    "text": {
     "ru": "дартс"
@@ -2747,7 +2829,7 @@
   {
    "id": "deer",
    "section": "animals",
-   "order": 13,
+   "order": 10,
    "image": "images/deer.webp",
    "text": {
     "ru": "олень"
@@ -2788,8 +2870,8 @@
   },
   {
    "id": "dessert",
-   "section": "food",
-   "order": 36,
+   "section": "desserts",
+   "order": 7,
    "image": "images/dessert.webp",
    "text": {
     "ru": "десерт"
@@ -2803,7 +2885,7 @@
   {
    "id": "dining_table",
    "section": "furniture",
-   "order": 8,
+   "order": 9,
    "image": "images/dining_table.webp",
    "text": {
     "ru": "обеденный стол"
@@ -2817,7 +2899,7 @@
   {
    "id": "dinosaur",
    "section": "toys_games",
-   "order": 9,
+   "order": 8,
    "image": "images/dinosaur.webp",
    "text": {
     "ru": "динозавр"
@@ -2831,7 +2913,7 @@
   {
    "id": "dirty",
    "section": "descriptors",
-   "order": 13,
+   "order": 15,
    "image": "images/dirty.webp",
    "text": {
     "ru": "грязный"
@@ -2845,7 +2927,7 @@
   {
    "id": "dish",
    "section": "dishes",
-   "order": 5,
+   "order": 1,
    "image": "images/dish.webp",
    "text": {
     "ru": "блюдо"
@@ -2858,8 +2940,8 @@
   },
   {
    "id": "dishes",
-   "section": "dishes",
-   "order": 6,
+   "section": "tableware",
+   "order": 5,
    "image": "images/dishes.webp",
    "text": {
     "ru": "посуда"
@@ -2873,7 +2955,7 @@
   {
    "id": "dolphin",
    "section": "animals",
-   "order": 14,
+   "order": 11,
    "image": "images/dolphin.webp",
    "text": {
     "ru": "дельфин"
@@ -2887,7 +2969,7 @@
   {
    "id": "donkey",
    "section": "animals",
-   "order": 15,
+   "order": 12,
    "image": "images/donkey.webp",
    "text": {
     "ru": "осёл"
@@ -2900,8 +2982,8 @@
   },
   {
    "id": "dove",
-   "section": "animals",
-   "order": 16,
+   "section": "birds",
+   "order": 2,
    "image": "images/dove.webp",
    "text": {
     "ru": "голубь"
@@ -2913,9 +2995,23 @@
    "prio": 2
   },
   {
+   "id": "draining_board",
+   "section": "furniture",
+   "order": 10,
+   "image": "images/draining_board.webp",
+   "text": {
+    "ru": "мойка"
+   },
+   "audio": {
+    "ru": "audio/ru/draining_board.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "dresser",
    "section": "furniture",
-   "order": 9,
+   "order": 11,
    "image": "images/dresser.webp",
    "text": {
     "ru": "комод"
@@ -2929,7 +3025,7 @@
   {
    "id": "dressing_gown",
    "section": "clothes",
-   "order": 13,
+   "order": 10,
    "image": "images/dressing_gown.webp",
    "text": {
     "ru": "халат"
@@ -2943,7 +3039,7 @@
   {
    "id": "dry",
    "section": "descriptors",
-   "order": 14,
+   "order": 16,
    "image": "images/dry.webp",
    "text": {
     "ru": "сухой"
@@ -2971,7 +3067,7 @@
   {
    "id": "electric_razor",
    "section": "household",
-   "order": 16,
+   "order": 13,
    "image": "images/electric_razor.webp",
    "text": {
     "ru": "электробритва"
@@ -2985,7 +3081,7 @@
   {
    "id": "elephant",
    "section": "animals",
-   "order": 17,
+   "order": 13,
    "image": "images/elephant.webp",
    "text": {
     "ru": "слон"
@@ -2999,7 +3095,7 @@
   {
    "id": "empty",
    "section": "descriptors",
-   "order": 15,
+   "order": 17,
    "image": "images/empty.webp",
    "text": {
     "ru": "пустой"
@@ -3069,7 +3165,7 @@
   {
    "id": "fairy",
    "section": "toys_games",
-   "order": 10,
+   "order": 9,
    "image": "images/fairy.webp",
    "text": {
     "ru": "фея"
@@ -3097,7 +3193,7 @@
   {
    "id": "fancy",
    "section": "descriptors",
-   "order": 16,
+   "order": 18,
    "image": "images/fancy.webp",
    "text": {
     "ru": "модный"
@@ -3111,7 +3207,7 @@
   {
    "id": "fat",
    "section": "descriptors",
-   "order": 17,
+   "order": 19,
    "image": "images/fat.webp",
    "text": {
     "ru": "толстый"
@@ -3125,7 +3221,7 @@
   {
    "id": "fax_machine",
    "section": "household",
-   "order": 17,
+   "order": 14,
    "image": "images/fax_machine.webp",
    "text": {
     "ru": "факс"
@@ -3153,7 +3249,7 @@
   {
    "id": "ferry",
    "section": "transport",
-   "order": 4,
+   "order": 5,
    "image": "images/ferry.webp",
    "text": {
     "ru": "паром"
@@ -3166,8 +3262,8 @@
   },
   {
    "id": "fire",
-   "section": "descriptors",
-   "order": 18,
+   "section": "outside",
+   "order": 4,
    "image": "images/fire.webp",
    "text": {
     "ru": "огонь"
@@ -3175,7 +3271,7 @@
    "audio": {
     "ru": "audio/ru/fire.mp3"
    },
-   "pos": "adj",
+   "pos": "n",
    "prio": 2
   },
   {
@@ -3194,8 +3290,8 @@
   },
   {
    "id": "flame",
-   "section": "descriptors",
-   "order": 19,
+   "section": "outside",
+   "order": 5,
    "image": "images/flame.webp",
    "text": {
     "ru": "пламя"
@@ -3203,13 +3299,13 @@
    "audio": {
     "ru": "audio/ru/flame.mp3"
    },
-   "pos": "adj",
+   "pos": "n",
    "prio": 2
   },
   {
    "id": "flute",
    "section": "toys_games",
-   "order": 11,
+   "order": 10,
    "image": "images/flute.webp",
    "text": {
     "ru": "флейта"
@@ -3222,8 +3318,8 @@
   },
   {
    "id": "fly",
-   "section": "animals",
-   "order": 18,
+   "section": "insects",
+   "order": 3,
    "image": "images/fly.webp",
    "text": {
     "ru": "муха"
@@ -3237,7 +3333,7 @@
   {
    "id": "food",
    "section": "food",
-   "order": 37,
+   "order": 26,
    "image": "images/food.webp",
    "text": {
     "ru": "еда"
@@ -3265,7 +3361,7 @@
   {
    "id": "fox",
    "section": "animals",
-   "order": 19,
+   "order": 14,
    "image": "images/fox.webp",
    "text": {
     "ru": "лиса"
@@ -3293,7 +3389,7 @@
   {
    "id": "furniture",
    "section": "furniture",
-   "order": 10,
+   "order": 12,
    "image": "images/furniture.webp",
    "text": {
     "ru": "мебель"
@@ -3321,7 +3417,7 @@
   {
    "id": "ghost",
    "section": "toys_games",
-   "order": 12,
+   "order": 11,
    "image": "images/ghost.webp",
    "text": {
     "ru": "призрак"
@@ -3335,7 +3431,7 @@
   {
    "id": "giraffe",
    "section": "animals",
-   "order": 20,
+   "order": 15,
    "image": "images/giraffe.webp",
    "text": {
     "ru": "жираф"
@@ -3349,7 +3445,7 @@
   {
    "id": "goat",
    "section": "animals",
-   "order": 21,
+   "order": 16,
    "image": "images/goat.webp",
    "text": {
     "ru": "коза"
@@ -3377,7 +3473,7 @@
   {
    "id": "gorilla",
    "section": "animals",
-   "order": 22,
+   "order": 17,
    "image": "images/gorilla.webp",
    "text": {
     "ru": "горилла"
@@ -3391,7 +3487,7 @@
   {
    "id": "grapes",
    "section": "food",
-   "order": 38,
+   "order": 27,
    "image": "images/grapes.webp",
    "text": {
     "ru": "виноград"
@@ -3404,8 +3500,8 @@
   },
   {
    "id": "grater",
-   "section": "dishes",
-   "order": 7,
+   "section": "tableware",
+   "order": 6,
    "image": "images/grater.webp",
    "text": {
     "ru": "тёрка"
@@ -3419,7 +3515,7 @@
   {
    "id": "guitar",
    "section": "toys_games",
-   "order": 13,
+   "order": 12,
    "image": "images/guitar.webp",
    "text": {
     "ru": "гитара"
@@ -3446,8 +3542,8 @@
   },
   {
    "id": "haircut",
-   "section": "actions",
-   "order": 10,
+   "section": "health_routines",
+   "order": 6,
    "image": "images/haircut.webp",
    "text": {
     "ru": "стрижка"
@@ -3455,13 +3551,13 @@
    "audio": {
     "ru": "audio/ru/haircut.mp3"
    },
-   "pos": "v",
+   "pos": "n",
    "prio": 2
   },
   {
    "id": "hamburger",
    "section": "food",
-   "order": 39,
+   "order": 28,
    "image": "images/hamburger.webp",
    "text": {
     "ru": "гамбургер"
@@ -3475,7 +3571,7 @@
   {
    "id": "hamster",
    "section": "animals",
-   "order": 23,
+   "order": 18,
    "image": "images/hamster.webp",
    "text": {
     "ru": "хомяк"
@@ -3489,7 +3585,7 @@
   {
    "id": "handle_bars",
    "section": "transport",
-   "order": 5,
+   "order": 6,
    "image": "images/handle_bars.webp",
    "text": {
     "ru": "руль"
@@ -3503,7 +3599,7 @@
   {
    "id": "hangar",
    "section": "transport",
-   "order": 6,
+   "order": 7,
    "image": "images/hangar.webp",
    "text": {
     "ru": "ангар"
@@ -3516,8 +3612,8 @@
   },
   {
    "id": "hard_hat",
-   "section": "clothes",
-   "order": 14,
+   "section": "headwear",
+   "order": 3,
    "image": "images/hard_hat.webp",
    "text": {
     "ru": "каска"
@@ -3531,7 +3627,7 @@
   {
    "id": "headphones",
    "section": "household",
-   "order": 18,
+   "order": 15,
    "image": "images/headphones.webp",
    "text": {
     "ru": "наушники"
@@ -3557,9 +3653,23 @@
    "prio": 2
   },
   {
+   "id": "hedgehog",
+   "section": "animals",
+   "order": 19,
+   "image": "images/hedgehog.webp",
+   "text": {
+    "ru": "ёжик"
+   },
+   "audio": {
+    "ru": "audio/ru/hedgehog.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "heel_of_shoe",
    "section": "clothes",
-   "order": 15,
+   "order": 11,
    "image": "images/heel_of_shoe.webp",
    "text": {
     "ru": "каблук"
@@ -3572,8 +3682,8 @@
   },
   {
    "id": "helmet",
-   "section": "clothes",
-   "order": 16,
+   "section": "headwear",
+   "order": 4,
    "image": "images/helmet.webp",
    "text": {
     "ru": "шлем"
@@ -3587,7 +3697,7 @@
   {
    "id": "hexagon",
    "section": "numbers_shapes",
-   "order": 4,
+   "order": 3,
    "image": "images/hexagon.webp",
    "text": {
     "ru": "шестиугольник"
@@ -3615,7 +3725,7 @@
   {
    "id": "hippopotamus",
    "section": "animals",
-   "order": 24,
+   "order": 20,
    "image": "images/hippopotamus.webp",
    "text": {
     "ru": "бегемот"
@@ -3629,7 +3739,7 @@
   {
    "id": "horse",
    "section": "animals",
-   "order": 25,
+   "order": 21,
    "image": "images/horse.webp",
    "text": {
     "ru": "лошадь"
@@ -3641,9 +3751,23 @@
    "prio": 2
   },
   {
+   "id": "hose",
+   "section": "outside",
+   "order": 6,
+   "image": "images/hose.webp",
+   "text": {
+    "ru": "шланг"
+   },
+   "audio": {
+    "ru": "audio/ru/hose.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "hot_air_balloon",
    "section": "transport",
-   "order": 7,
+   "order": 8,
    "image": "images/hot_air_balloon.webp",
    "text": {
     "ru": "воздушный шар"
@@ -3657,7 +3781,7 @@
   {
    "id": "hot_dog",
    "section": "food",
-   "order": 40,
+   "order": 29,
    "image": "images/hot_dog.webp",
    "text": {
     "ru": "хотдог"
@@ -3680,6 +3804,20 @@
     "ru": "audio/ru/how_many.mp3"
    },
    "pos": "adv",
+   "prio": 2
+  },
+  {
+   "id": "ice_cream",
+   "section": "desserts",
+   "order": 8,
+   "image": "images/ice_cream.webp",
+   "text": {
+    "ru": "мороженое"
+   },
+   "audio": {
+    "ru": "audio/ru/ice_cream.mp3"
+   },
+   "pos": "n",
    "prio": 2
   },
   {
@@ -3713,7 +3851,7 @@
   {
    "id": "jeep",
    "section": "transport",
-   "order": 8,
+   "order": 9,
    "image": "images/jeep.webp",
    "text": {
     "ru": "джип"
@@ -3726,8 +3864,8 @@
   },
   {
    "id": "jelly",
-   "section": "food",
-   "order": 41,
+   "section": "desserts",
+   "order": 9,
    "image": "images/jelly.webp",
    "text": {
     "ru": "желе"
@@ -3740,8 +3878,8 @@
   },
   {
    "id": "jelly_beans",
-   "section": "food",
-   "order": 42,
+   "section": "desserts",
+   "order": 10,
    "image": "images/jelly_beans.webp",
    "text": {
     "ru": "мармеладки"
@@ -3768,8 +3906,8 @@
   },
   {
    "id": "judo_belt",
-   "section": "clothes",
-   "order": 17,
+   "section": "sport",
+   "order": 3,
    "image": "images/judo_belt.webp",
    "text": {
     "ru": "пояс дзюдо"
@@ -3783,7 +3921,7 @@
   {
    "id": "jumper",
    "section": "clothes",
-   "order": 18,
+   "order": 12,
    "image": "images/jumper.webp",
    "text": {
     "ru": "джемпер"
@@ -3797,7 +3935,7 @@
   {
    "id": "kangaroo",
    "section": "animals",
-   "order": 26,
+   "order": 22,
    "image": "images/kangaroo.webp",
    "text": {
     "ru": "кенгуру"
@@ -3811,7 +3949,7 @@
   {
    "id": "kebab",
    "section": "food",
-   "order": 43,
+   "order": 30,
    "image": "images/kebab.webp",
    "text": {
     "ru": "кебаб"
@@ -3823,9 +3961,23 @@
    "prio": 2
   },
   {
+   "id": "kite",
+   "section": "toys_games",
+   "order": 13,
+   "image": "images/kite.webp",
+   "text": {
+    "ru": "воздушный змей"
+   },
+   "audio": {
+    "ru": "audio/ru/kite.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "kiwi",
    "section": "food",
-   "order": 44,
+   "order": 31,
    "image": "images/kiwi.webp",
    "text": {
     "ru": "киви"
@@ -3839,7 +3991,7 @@
   {
    "id": "koala",
    "section": "animals",
-   "order": 27,
+   "order": 23,
    "image": "images/koala.webp",
    "text": {
     "ru": "коала"
@@ -3867,7 +4019,7 @@
   {
    "id": "leg_warmers",
    "section": "clothes",
-   "order": 19,
+   "order": 13,
    "image": "images/leg_warmers.webp",
    "text": {
     "ru": "гетры"
@@ -3880,8 +4032,8 @@
   },
   {
    "id": "lemonade",
-   "section": "food",
-   "order": 45,
+   "section": "drinks",
+   "order": 7,
    "image": "images/lemonade.webp",
    "text": {
     "ru": "лимонад"
@@ -3895,7 +4047,7 @@
   {
    "id": "lettuce",
    "section": "food",
-   "order": 46,
+   "order": 32,
    "image": "images/lettuce.webp",
    "text": {
     "ru": "салат"
@@ -3908,8 +4060,8 @@
   },
   {
    "id": "lid",
-   "section": "dishes",
-   "order": 8,
+   "section": "tableware",
+   "order": 7,
    "image": "images/lid.webp",
    "text": {
     "ru": "крышка"
@@ -3937,7 +4089,7 @@
   {
    "id": "lion",
    "section": "animals",
-   "order": 28,
+   "order": 24,
    "image": "images/lion.webp",
    "text": {
     "ru": "лев"
@@ -3965,7 +4117,7 @@
   {
    "id": "make_up",
    "section": "household",
-   "order": 19,
+   "order": 16,
    "image": "images/make_up.webp",
    "text": {
     "ru": "макияж"
@@ -3979,7 +4131,7 @@
   {
    "id": "mango",
    "section": "food",
-   "order": 47,
+   "order": 33,
    "image": "images/mango.webp",
    "text": {
     "ru": "манго"
@@ -3993,7 +4145,7 @@
   {
    "id": "mars",
    "section": "outside",
-   "order": 4,
+   "order": 7,
    "image": "images/mars.webp",
    "text": {
     "ru": "марс"
@@ -4007,7 +4159,7 @@
   {
    "id": "mash_potato",
    "section": "food",
-   "order": 48,
+   "order": 34,
    "image": "images/mash_potato.webp",
    "text": {
     "ru": "картофельное пюре"
@@ -4035,7 +4187,7 @@
   {
    "id": "mayonnaise",
    "section": "food",
-   "order": 49,
+   "order": 35,
    "image": "images/mayonnaise.webp",
    "text": {
     "ru": "майонез"
@@ -4049,7 +4201,7 @@
   {
    "id": "meat",
    "section": "food",
-   "order": 50,
+   "order": 36,
    "image": "images/meat.webp",
    "text": {
     "ru": "мясо"
@@ -4063,7 +4215,7 @@
   {
    "id": "melon",
    "section": "food",
-   "order": 51,
+   "order": 37,
    "image": "images/melon.webp",
    "text": {
     "ru": "дыня"
@@ -4076,8 +4228,8 @@
   },
   {
    "id": "mend",
-   "section": "descriptors",
-   "order": 23,
+   "section": "actions",
+   "order": 10,
    "image": "images/mend.webp",
    "text": {
     "ru": "чинить"
@@ -4085,13 +4237,13 @@
    "audio": {
     "ru": "audio/ru/mend.mp3"
    },
-   "pos": "adj",
+   "pos": "v",
    "prio": 2
   },
   {
    "id": "menu",
    "section": "food",
-   "order": 52,
+   "order": 38,
    "image": "images/menu.webp",
    "text": {
     "ru": "меню"
@@ -4104,8 +4256,8 @@
   },
   {
    "id": "meringues",
-   "section": "food",
-   "order": 53,
+   "section": "desserts",
+   "order": 11,
    "image": "images/meringues.webp",
    "text": {
     "ru": "безе"
@@ -4119,7 +4271,7 @@
   {
    "id": "merry_go_round",
    "section": "outside",
-   "order": 5,
+   "order": 8,
    "image": "images/merry_go_round.webp",
    "text": {
     "ru": "карусель"
@@ -4131,23 +4283,9 @@
    "prio": 2
   },
   {
-   "id": "minced_meat",
-   "section": "food",
-   "order": 54,
-   "image": "images/minced_meat.webp",
-   "text": {
-    "ru": "фарш"
-   },
-   "audio": {
-    "ru": "audio/ru/minced_meat.mp3"
-   },
-   "pos": "n",
-   "prio": 2
-  },
-  {
    "id": "mini_bus",
    "section": "transport",
-   "order": 9,
+   "order": 10,
    "image": "images/mini_bus.webp",
    "text": {
     "ru": "микроавтобус"
@@ -4160,8 +4298,8 @@
   },
   {
    "id": "mixer",
-   "section": "dishes",
-   "order": 9,
+   "section": "tableware",
+   "order": 8,
    "image": "images/mixer.webp",
    "text": {
     "ru": "миксер"
@@ -4175,7 +4313,7 @@
   {
    "id": "monkey",
    "section": "animals",
-   "order": 29,
+   "order": 25,
    "image": "images/monkey.webp",
    "text": {
     "ru": "обезьяна"
@@ -4203,7 +4341,7 @@
   {
    "id": "mop",
    "section": "household",
-   "order": 20,
+   "order": 17,
    "image": "images/mop.webp",
    "text": {
     "ru": "швабра"
@@ -4216,8 +4354,8 @@
   },
   {
    "id": "moth",
-   "section": "animals",
-   "order": 30,
+   "section": "insects",
+   "order": 4,
    "image": "images/moth.webp",
    "text": {
     "ru": "мотылёк"
@@ -4245,7 +4383,7 @@
   {
    "id": "mushroom_soup",
    "section": "food",
-   "order": 55,
+   "order": 39,
    "image": "images/mushroom_soup.webp",
    "text": {
     "ru": "грибной суп"
@@ -4267,13 +4405,13 @@
    "audio": {
     "ru": "audio/ru/neutral_face.mp3"
    },
-   "pos": "adj",
+   "pos": "n",
    "prio": 2
   },
   {
    "id": "new",
    "section": "descriptors",
-   "order": 24,
+   "order": 23,
    "image": "images/new.webp",
    "text": {
     "ru": "новый"
@@ -4287,7 +4425,7 @@
   {
    "id": "noisy",
    "section": "descriptors",
-   "order": 25,
+   "order": 24,
    "image": "images/noisy.webp",
    "text": {
     "ru": "шумно"
@@ -4295,7 +4433,7 @@
    "audio": {
     "ru": "audio/ru/noisy.mp3"
    },
-   "pos": "adj",
+   "pos": "adv",
    "prio": 2
   },
   {
@@ -4315,7 +4453,7 @@
   {
    "id": "nuts",
    "section": "food",
-   "order": 56,
+   "order": 40,
    "image": "images/nuts.webp",
    "text": {
     "ru": "орехи"
@@ -4329,7 +4467,7 @@
   {
    "id": "ointment",
    "section": "household",
-   "order": 21,
+   "order": 18,
    "image": "images/ointment.webp",
    "text": {
     "ru": "мазь"
@@ -4343,7 +4481,7 @@
   {
    "id": "old",
    "section": "descriptors",
-   "order": 26,
+   "order": 25,
    "image": "images/old.webp",
    "text": {
     "ru": "старый"
@@ -4357,7 +4495,7 @@
   {
    "id": "onion",
    "section": "food",
-   "order": 57,
+   "order": 41,
    "image": "images/onion.webp",
    "text": {
     "ru": "лук"
@@ -4371,7 +4509,7 @@
   {
    "id": "onion_soup",
    "section": "food",
-   "order": 58,
+   "order": 42,
    "image": "images/onion_soup.webp",
    "text": {
     "ru": "луковый суп"
@@ -4399,7 +4537,7 @@
   {
    "id": "orange",
    "section": "food",
-   "order": 59,
+   "order": 43,
    "image": "images/orange.webp",
    "text": {
     "ru": "апельсин"
@@ -4412,8 +4550,8 @@
   },
   {
    "id": "ostrich",
-   "section": "animals",
-   "order": 31,
+   "section": "birds",
+   "order": 3,
    "image": "images/ostrich.webp",
    "text": {
     "ru": "страус"
@@ -4426,8 +4564,8 @@
   },
   {
    "id": "owl",
-   "section": "animals",
-   "order": 32,
+   "section": "birds",
+   "order": 4,
    "image": "images/owl.webp",
    "text": {
     "ru": "сова"
@@ -4440,8 +4578,8 @@
   },
   {
    "id": "palm_tree",
-   "section": "places",
-   "order": 8,
+   "section": "outside",
+   "order": 9,
    "image": "images/palm_tree.webp",
    "text": {
     "ru": "пальмовое дерево"
@@ -4455,7 +4593,7 @@
   {
    "id": "pancakes",
    "section": "food",
-   "order": 60,
+   "order": 44,
    "image": "images/pancakes.webp",
    "text": {
     "ru": "блины"
@@ -4469,7 +4607,7 @@
   {
    "id": "panda",
    "section": "animals",
-   "order": 33,
+   "order": 26,
    "image": "images/panda.webp",
    "text": {
     "ru": "панда"
@@ -4482,8 +4620,8 @@
   },
   {
    "id": "paper_towel",
-   "section": "dishes",
-   "order": 10,
+   "section": "household",
+   "order": 19,
    "image": "images/paper_towel.webp",
    "text": {
     "ru": "бумажное полотенце"
@@ -4497,7 +4635,7 @@
   {
    "id": "parachute",
    "section": "transport",
-   "order": 10,
+   "order": 11,
    "image": "images/parachute.webp",
    "text": {
     "ru": "парашют"
@@ -4511,7 +4649,7 @@
   {
    "id": "pasta",
    "section": "food",
-   "order": 61,
+   "order": 45,
    "image": "images/pasta.webp",
    "text": {
     "ru": "макароны"
@@ -4525,7 +4663,7 @@
   {
    "id": "pea_soup",
    "section": "food",
-   "order": 62,
+   "order": 46,
    "image": "images/pea_soup.webp",
    "text": {
     "ru": "гороховый суп"
@@ -4538,8 +4676,8 @@
   },
   {
    "id": "peacock",
-   "section": "animals",
-   "order": 34,
+   "section": "birds",
+   "order": 5,
    "image": "images/peacock.webp",
    "text": {
     "ru": "павлин"
@@ -4553,7 +4691,7 @@
   {
    "id": "peanut",
    "section": "food",
-   "order": 63,
+   "order": 47,
    "image": "images/peanut.webp",
    "text": {
     "ru": "арахис"
@@ -4567,7 +4705,7 @@
   {
    "id": "pear",
    "section": "food",
-   "order": 64,
+   "order": 48,
    "image": "images/pear.webp",
    "text": {
     "ru": "груша"
@@ -4579,9 +4717,23 @@
    "prio": 2
   },
   {
+   "id": "pencil_sharpener",
+   "section": "school",
+   "order": 3,
+   "image": "images/pencil_sharpener.webp",
+   "text": {
+    "ru": "точилка"
+   },
+   "audio": {
+    "ru": "audio/ru/pencil_sharpener.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "pentagon",
    "section": "numbers_shapes",
-   "order": 5,
+   "order": 4,
    "image": "images/pentagon.webp",
    "text": {
     "ru": "пятиугольник"
@@ -4595,7 +4747,7 @@
   {
    "id": "pepper",
    "section": "food",
-   "order": 65,
+   "order": 49,
    "image": "images/pepper.webp",
    "text": {
     "ru": "перец"
@@ -4609,7 +4761,7 @@
   {
    "id": "perfume",
    "section": "household",
-   "order": 22,
+   "order": 20,
    "image": "images/perfume.webp",
    "text": {
     "ru": "духи"
@@ -4636,8 +4788,8 @@
   },
   {
    "id": "pie",
-   "section": "food",
-   "order": 66,
+   "section": "desserts",
+   "order": 12,
    "image": "images/pie.webp",
    "text": {
     "ru": "пирог"
@@ -4651,7 +4803,7 @@
   {
    "id": "pig",
    "section": "animals",
-   "order": 35,
+   "order": 27,
    "image": "images/pig.webp",
    "text": {
     "ru": "свинья"
@@ -4663,9 +4815,23 @@
    "prio": 2
   },
   {
+   "id": "pine_cone",
+   "section": "outside",
+   "order": 10,
+   "image": "images/pine_cone.webp",
+   "text": {
+    "ru": "шишка"
+   },
+   "audio": {
+    "ru": "audio/ru/pine_cone.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "pineapple",
    "section": "food",
-   "order": 67,
+   "order": 50,
    "image": "images/pineapple.webp",
    "text": {
     "ru": "ананас"
@@ -4678,8 +4844,8 @@
   },
   {
    "id": "pineapple_juice",
-   "section": "food",
-   "order": 68,
+   "section": "drinks",
+   "order": 8,
    "image": "images/pineapple_juice.webp",
    "text": {
     "ru": "ананасовый сок"
@@ -4693,7 +4859,7 @@
   {
    "id": "pizza",
    "section": "food",
-   "order": 69,
+   "order": 51,
    "image": "images/pizza.webp",
    "text": {
     "ru": "пицца"
@@ -4707,7 +4873,7 @@
   {
    "id": "police_car",
    "section": "transport",
-   "order": 11,
+   "order": 12,
    "image": "images/police_car.webp",
    "text": {
     "ru": "полицейская машина"
@@ -4719,9 +4885,23 @@
    "prio": 2
   },
   {
+   "id": "policeman",
+   "section": "family",
+   "order": 7,
+   "image": "images/policeman.webp",
+   "text": {
+    "ru": "полицейский"
+   },
+   "audio": {
+    "ru": "audio/ru/policeman.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "pop_socks",
    "section": "clothes",
-   "order": 20,
+   "order": 14,
    "image": "images/pop_socks.webp",
    "text": {
     "ru": "чулки"
@@ -4735,7 +4915,7 @@
   {
    "id": "potato",
    "section": "food",
-   "order": 70,
+   "order": 52,
    "image": "images/potato.webp",
    "text": {
     "ru": "картошка"
@@ -4749,7 +4929,7 @@
   {
    "id": "pretty",
    "section": "descriptors",
-   "order": 27,
+   "order": 26,
    "image": "images/pretty.webp",
    "text": {
     "ru": "красивая"
@@ -4763,13 +4943,27 @@
   {
    "id": "pretzel",
    "section": "food",
-   "order": 71,
+   "order": 53,
    "image": "images/pretzel.webp",
    "text": {
     "ru": "крендель"
    },
    "audio": {
     "ru": "audio/ru/pretzel.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
+   "id": "pumpkin",
+   "section": "food",
+   "order": 54,
+   "image": "images/pumpkin.webp",
+   "text": {
+    "ru": "тыква"
+   },
+   "audio": {
+    "ru": "audio/ru/pumpkin.mp3"
    },
    "pos": "n",
    "prio": 2
@@ -4791,7 +4985,7 @@
   {
    "id": "purse",
    "section": "clothes",
-   "order": 21,
+   "order": 15,
    "image": "images/purse.webp",
    "text": {
     "ru": "кошелёк"
@@ -4805,10 +4999,10 @@
   {
    "id": "rabbit",
    "section": "animals",
-   "order": 36,
+   "order": 28,
    "image": "images/rabbit.webp",
    "text": {
-    "ru": "заяц"
+    "ru": "кролик"
    },
    "audio": {
     "ru": "audio/ru/rabbit.mp3"
@@ -4819,7 +5013,7 @@
   {
    "id": "race_athletics",
    "section": "sport",
-   "order": 3,
+   "order": 4,
    "image": "images/race_athletics.webp",
    "text": {
     "ru": "бег"
@@ -4833,7 +5027,7 @@
   {
    "id": "radish",
    "section": "food",
-   "order": 72,
+   "order": 55,
    "image": "images/radish.webp",
    "text": {
     "ru": "редис"
@@ -4847,13 +5041,27 @@
   {
    "id": "rainbow",
    "section": "outside",
-   "order": 6,
+   "order": 11,
    "image": "images/rainbow.webp",
    "text": {
     "ru": "радуга"
    },
    "audio": {
     "ru": "audio/ru/rainbow.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
+   "id": "raisin",
+   "section": "food",
+   "order": 56,
+   "image": "images/raisin.webp",
+   "text": {
+    "ru": "изюм"
+   },
+   "audio": {
+    "ru": "audio/ru/raisin.mp3"
    },
    "pos": "n",
    "prio": 2
@@ -4889,7 +5097,7 @@
   {
    "id": "rat",
    "section": "animals",
-   "order": 37,
+   "order": 29,
    "image": "images/rat.webp",
    "text": {
     "ru": "крыса"
@@ -4903,7 +5111,7 @@
   {
    "id": "remote_control",
    "section": "household",
-   "order": 23,
+   "order": 21,
    "image": "images/remote_control.webp",
    "text": {
     "ru": "пульт"
@@ -4917,7 +5125,7 @@
   {
    "id": "rhinoceros",
    "section": "animals",
-   "order": 38,
+   "order": 30,
    "image": "images/rhinoceros.webp",
    "text": {
     "ru": "носорог"
@@ -4931,7 +5139,7 @@
   {
    "id": "rice",
    "section": "food",
-   "order": 73,
+   "order": 57,
    "image": "images/rice.webp",
    "text": {
     "ru": "рис"
@@ -4945,7 +5153,7 @@
   {
    "id": "rocking_chair",
    "section": "furniture",
-   "order": 11,
+   "order": 13,
    "image": "images/rocking_chair.webp",
    "text": {
     "ru": "кресло-качалка"
@@ -4958,8 +5166,8 @@
   },
   {
    "id": "rolling_pin",
-   "section": "dishes",
-   "order": 11,
+   "section": "tableware",
+   "order": 9,
    "image": "images/rolling_pin.webp",
    "text": {
     "ru": "скалка"
@@ -4971,9 +5179,23 @@
    "prio": 2
   },
   {
+   "id": "roman_blind",
+   "section": "household",
+   "order": 22,
+   "image": "images/roman_blind.webp",
+   "text": {
+    "ru": "жалюзи"
+   },
+   "audio": {
+    "ru": "audio/ru/roman_blind.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "roots",
    "section": "outside",
-   "order": 7,
+   "order": 12,
    "image": "images/roots.webp",
    "text": {
     "ru": "корни"
@@ -4987,7 +5209,7 @@
   {
    "id": "rose",
    "section": "outside",
-   "order": 8,
+   "order": 13,
    "image": "images/rose.webp",
    "text": {
     "ru": "роза"
@@ -5015,7 +5237,7 @@
   {
    "id": "salt",
    "section": "food",
-   "order": 74,
+   "order": 58,
    "image": "images/salt.webp",
    "text": {
     "ru": "соль"
@@ -5028,8 +5250,8 @@
   },
   {
    "id": "salty",
-   "section": "food",
-   "order": 75,
+   "section": "descriptors",
+   "order": 27,
    "image": "images/salty.webp",
    "text": {
     "ru": "солёный"
@@ -5037,13 +5259,13 @@
    "audio": {
     "ru": "audio/ru/salty.mp3"
    },
-   "pos": "n",
+   "pos": "adj",
    "prio": 2
   },
   {
    "id": "sandwich",
    "section": "food",
-   "order": 76,
+   "order": 59,
    "image": "images/sandwich.webp",
    "text": {
     "ru": "сэндвич"
@@ -5056,8 +5278,8 @@
   },
   {
    "id": "saucer",
-   "section": "dishes",
-   "order": 12,
+   "section": "tableware",
+   "order": 10,
    "image": "images/saucer.webp",
    "text": {
     "ru": "блюдце"
@@ -5071,7 +5293,7 @@
   {
    "id": "sausage",
    "section": "food",
-   "order": 77,
+   "order": 60,
    "image": "images/sausage.webp",
    "text": {
     "ru": "колбаса"
@@ -5084,8 +5306,8 @@
   },
   {
    "id": "scales",
-   "section": "dishes",
-   "order": 13,
+   "section": "tableware",
+   "order": 11,
    "image": "images/scales.webp",
    "text": {
     "ru": "весы"
@@ -5113,7 +5335,7 @@
   {
    "id": "school_bag",
    "section": "clothes",
-   "order": 22,
+   "order": 16,
    "image": "images/school_bag.webp",
    "text": {
     "ru": "портфель"
@@ -5125,9 +5347,37 @@
    "prio": 2
   },
   {
+   "id": "screw",
+   "section": "household",
+   "order": 23,
+   "image": "images/screw.webp",
+   "text": {
+    "ru": "винт"
+   },
+   "audio": {
+    "ru": "audio/ru/screw.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
+   "id": "scrubbing_brush",
+   "section": "household",
+   "order": 24,
+   "image": "images/scrubbing_brush.webp",
+   "text": {
+    "ru": "щётка"
+   },
+   "audio": {
+    "ru": "audio/ru/scrubbing_brush.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "seagull",
-   "section": "animals",
-   "order": 39,
+   "section": "birds",
+   "order": 6,
    "image": "images/seagull.webp",
    "text": {
     "ru": "чайка"
@@ -5141,7 +5391,7 @@
   {
    "id": "seal",
    "section": "animals",
-   "order": 40,
+   "order": 31,
    "image": "images/seal.webp",
    "text": {
     "ru": "тюлень"
@@ -5167,6 +5417,34 @@
    "prio": 2
   },
   {
+   "id": "shampoo",
+   "section": "health_routines",
+   "order": 7,
+   "image": "images/shampoo.webp",
+   "text": {
+    "ru": "шампунь"
+   },
+   "audio": {
+    "ru": "audio/ru/shampoo.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
+   "id": "sheep",
+   "section": "animals",
+   "order": 32,
+   "image": "images/sheep.webp",
+   "text": {
+    "ru": "овца"
+   },
+   "audio": {
+    "ru": "audio/ru/sheep.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "shiny",
    "section": "descriptors",
    "order": 28,
@@ -5183,7 +5461,7 @@
   {
    "id": "shrimp",
    "section": "food",
-   "order": 78,
+   "order": 61,
    "image": "images/shrimp.webp",
    "text": {
     "ru": "креветка"
@@ -5210,8 +5488,8 @@
   },
   {
    "id": "sieve",
-   "section": "dishes",
-   "order": 14,
+   "section": "tableware",
+   "order": 12,
    "image": "images/sieve.webp",
    "text": {
     "ru": "сито"
@@ -5239,7 +5517,7 @@
   {
    "id": "single_bed",
    "section": "furniture",
-   "order": 12,
+   "order": 14,
    "image": "images/single_bed.webp",
    "text": {
     "ru": "односпальная кровать"
@@ -5251,9 +5529,23 @@
    "prio": 2
   },
   {
+   "id": "sink",
+   "section": "household",
+   "order": 25,
+   "image": "images/sink.webp",
+   "text": {
+    "ru": "раковина"
+   },
+   "audio": {
+    "ru": "audio/ru/sink.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "skate_park",
    "section": "outside",
-   "order": 9,
+   "order": 14,
    "image": "images/skate_park.webp",
    "text": {
     "ru": "скейт-парк"
@@ -5267,7 +5559,7 @@
   {
    "id": "skateboard",
    "section": "transport",
-   "order": 12,
+   "order": 13,
    "image": "images/skateboard.webp",
    "text": {
     "ru": "скейтборд"
@@ -5295,7 +5587,7 @@
   {
    "id": "sleigh",
    "section": "transport",
-   "order": 13,
+   "order": 14,
    "image": "images/sleigh.webp",
    "text": {
     "ru": "санки"
@@ -5309,7 +5601,7 @@
   {
    "id": "snake",
    "section": "animals",
-   "order": 41,
+   "order": 33,
    "image": "images/snake.webp",
    "text": {
     "ru": "змея"
@@ -5336,8 +5628,8 @@
   },
   {
    "id": "sour",
-   "section": "food",
-   "order": 79,
+   "section": "descriptors",
+   "order": 29,
    "image": "images/sour.webp",
    "text": {
     "ru": "кислый"
@@ -5345,13 +5637,13 @@
    "audio": {
     "ru": "audio/ru/sour.mp3"
    },
-   "pos": "n",
+   "pos": "adj",
    "prio": 2
   },
   {
    "id": "spaghetti_bolognaise",
    "section": "food",
-   "order": 80,
+   "order": 62,
    "image": "images/spaghetti_bolognaise.webp",
    "text": {
     "ru": "спагетти болоньезе"
@@ -5364,8 +5656,8 @@
   },
   {
    "id": "spicy",
-   "section": "food",
-   "order": 81,
+   "section": "descriptors",
+   "order": 30,
    "image": "images/spicy.webp",
    "text": {
     "ru": "острый"
@@ -5373,13 +5665,13 @@
    "audio": {
     "ru": "audio/ru/spicy.mp3"
    },
-   "pos": "n",
+   "pos": "adj",
    "prio": 2
   },
   {
    "id": "spinach",
    "section": "food",
-   "order": 82,
+   "order": 63,
    "image": "images/spinach.webp",
    "text": {
     "ru": "шпинат"
@@ -5393,7 +5685,7 @@
   {
    "id": "squirrel",
    "section": "animals",
-   "order": 42,
+   "order": 34,
    "image": "images/squirrel.webp",
    "text": {
     "ru": "белка"
@@ -5407,7 +5699,7 @@
   {
    "id": "steak",
    "section": "food",
-   "order": 83,
+   "order": 64,
    "image": "images/steak.webp",
    "text": {
     "ru": "стейк"
@@ -5421,7 +5713,7 @@
   {
    "id": "steam_train",
    "section": "transport",
-   "order": 14,
+   "order": 15,
    "image": "images/steam_train.webp",
    "text": {
     "ru": "паровоз"
@@ -5449,7 +5741,7 @@
   {
    "id": "stick",
    "section": "outside",
-   "order": 10,
+   "order": 15,
    "image": "images/stick.webp",
    "text": {
     "ru": "палка"
@@ -5477,7 +5769,7 @@
   {
    "id": "sticky",
    "section": "descriptors",
-   "order": 29,
+   "order": 31,
    "image": "images/sticky.webp",
    "text": {
     "ru": "липкий"
@@ -5504,8 +5796,8 @@
   },
   {
    "id": "straw",
-   "section": "dishes",
-   "order": 15,
+   "section": "tableware",
+   "order": 13,
    "image": "images/straw.webp",
    "text": {
     "ru": "соломинка"
@@ -5519,7 +5811,7 @@
   {
    "id": "strawberry",
    "section": "food",
-   "order": 84,
+   "order": 65,
    "image": "images/strawberry.webp",
    "text": {
     "ru": "клубника"
@@ -5532,8 +5824,8 @@
   },
   {
    "id": "stubble",
-   "section": "descriptors",
-   "order": 30,
+   "section": "body",
+   "order": 22,
    "image": "images/stubble.webp",
    "text": {
     "ru": "щетина"
@@ -5541,13 +5833,13 @@
    "audio": {
     "ru": "audio/ru/stubble.mp3"
    },
-   "pos": "adj",
+   "pos": "n",
    "prio": 2
   },
   {
    "id": "sunglasses",
    "section": "clothes",
-   "order": 23,
+   "order": 17,
    "image": "images/sunglasses.webp",
    "text": {
     "ru": "солнцезащитные очки"
@@ -5574,8 +5866,8 @@
   },
   {
    "id": "swan",
-   "section": "animals",
-   "order": 43,
+   "section": "birds",
+   "order": 7,
    "image": "images/swan.webp",
    "text": {
     "ru": "лебедь"
@@ -5589,7 +5881,7 @@
   {
    "id": "swimming_trunks",
    "section": "clothes",
-   "order": 24,
+   "order": 18,
    "image": "images/swimming_trunks.webp",
    "text": {
     "ru": "плавки"
@@ -5602,8 +5894,8 @@
   },
   {
    "id": "swiss_roll",
-   "section": "food",
-   "order": 85,
+   "section": "desserts",
+   "order": 13,
    "image": "images/swiss_roll.webp",
    "text": {
     "ru": "рулет"
@@ -5615,9 +5907,23 @@
    "prio": 2
   },
   {
+   "id": "syringe",
+   "section": "health",
+   "order": 5,
+   "image": "images/syringe.webp",
+   "text": {
+    "ru": "шприц"
+   },
+   "audio": {
+    "ru": "audio/ru/syringe.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "tablecloth",
-   "section": "food",
-   "order": 86,
+   "section": "household",
+   "order": 26,
    "image": "images/tablecloth.webp",
    "text": {
     "ru": "скатерть"
@@ -5631,7 +5937,7 @@
   {
    "id": "tablets",
    "section": "health",
-   "order": 5,
+   "order": 6,
    "image": "images/tablets.webp",
    "text": {
     "ru": "таблетки"
@@ -5645,7 +5951,7 @@
   {
    "id": "tap",
    "section": "household",
-   "order": 24,
+   "order": 27,
    "image": "images/tap.webp",
    "text": {
     "ru": "кран"
@@ -5658,8 +5964,8 @@
   },
   {
    "id": "tattoo",
-   "section": "descriptors",
-   "order": 31,
+   "section": "body",
+   "order": 23,
    "image": "images/tattoo.webp",
    "text": {
     "ru": "тату"
@@ -5667,13 +5973,13 @@
    "audio": {
     "ru": "audio/ru/tattoo.mp3"
    },
-   "pos": "adj",
+   "pos": "n",
    "prio": 2
   },
   {
    "id": "tea",
-   "section": "food",
-   "order": 87,
+   "section": "drinks",
+   "order": 9,
    "image": "images/tea.webp",
    "text": {
     "ru": "чай"
@@ -5686,8 +5992,8 @@
   },
   {
    "id": "technology",
-   "section": "household",
-   "order": 25,
+   "section": "school",
+   "order": 4,
    "image": "images/technology.webp",
    "text": {
     "ru": "технологии"
@@ -5701,7 +6007,7 @@
   {
    "id": "teeth",
    "section": "body",
-   "order": 22,
+   "order": 24,
    "image": "images/teeth.webp",
    "text": {
     "ru": "зубы"
@@ -5715,7 +6021,7 @@
   {
    "id": "tennis",
    "section": "sport",
-   "order": 4,
+   "order": 5,
    "image": "images/tennis.webp",
    "text": {
     "ru": "теннис"
@@ -5742,8 +6048,8 @@
   },
   {
    "id": "thirsty",
-   "section": "feelings",
-   "order": 14,
+   "section": "actions",
+   "order": 11,
    "image": "images/thirsty.webp",
    "text": {
     "ru": "хочу пить"
@@ -5751,13 +6057,13 @@
    "audio": {
     "ru": "audio/ru/thirsty.mp3"
    },
-   "pos": "adj",
+   "pos": "v",
    "prio": 2
   },
   {
    "id": "throat",
    "section": "body",
-   "order": 23,
+   "order": 25,
    "image": "images/throat.webp",
    "text": {
     "ru": "горло"
@@ -5771,7 +6077,7 @@
   {
    "id": "tie",
    "section": "clothes",
-   "order": 25,
+   "order": 19,
    "image": "images/tie.webp",
    "text": {
     "ru": "галстук"
@@ -5785,7 +6091,7 @@
   {
    "id": "tiger",
    "section": "animals",
-   "order": 44,
+   "order": 35,
    "image": "images/tiger.webp",
    "text": {
     "ru": "тигр"
@@ -5798,8 +6104,8 @@
   },
   {
    "id": "timer",
-   "section": "dishes",
-   "order": 16,
+   "section": "tableware",
+   "order": 14,
    "image": "images/timer.webp",
    "text": {
     "ru": "таймер"
@@ -5813,7 +6119,7 @@
   {
    "id": "tired",
    "section": "feelings",
-   "order": 15,
+   "order": 14,
    "image": "images/tired.webp",
    "text": {
     "ru": "уставший"
@@ -5841,7 +6147,7 @@
   {
    "id": "to_bake",
    "section": "actions",
-   "order": 11,
+   "order": 12,
    "image": "images/to_bake.webp",
    "text": {
     "ru": "печь"
@@ -5855,7 +6161,7 @@
   {
    "id": "to_bathe",
    "section": "actions",
-   "order": 12,
+   "order": 13,
    "image": "images/to_bathe.webp",
    "text": {
     "ru": "принимать ванну"
@@ -5868,8 +6174,8 @@
   },
   {
    "id": "to_bite",
-   "section": "food",
-   "order": 88,
+   "section": "actions",
+   "order": 14,
    "image": "images/to_bite.webp",
    "text": {
     "ru": "кусать"
@@ -5877,13 +6183,13 @@
    "audio": {
     "ru": "audio/ru/to_bite.mp3"
    },
-   "pos": "n",
+   "pos": "v",
    "prio": 2
   },
   {
    "id": "to_blink",
    "section": "actions",
-   "order": 13,
+   "order": 15,
    "image": "images/to_blink.webp",
    "text": {
     "ru": "моргать"
@@ -5897,7 +6203,7 @@
   {
    "id": "to_blow",
    "section": "actions",
-   "order": 14,
+   "order": 16,
    "image": "images/to_blow.webp",
    "text": {
     "ru": "дуть"
@@ -5911,7 +6217,7 @@
   {
    "id": "to_carry",
    "section": "actions",
-   "order": 15,
+   "order": 17,
    "image": "images/to_carry.webp",
    "text": {
     "ru": "нести"
@@ -5925,7 +6231,7 @@
   {
    "id": "to_change_mind",
    "section": "actions",
-   "order": 16,
+   "order": 18,
    "image": "images/to_change_mind.webp",
    "text": {
     "ru": "передумать"
@@ -5939,7 +6245,7 @@
   {
    "id": "to_chase",
    "section": "actions",
-   "order": 17,
+   "order": 19,
    "image": "images/to_chase.webp",
    "text": {
     "ru": "преследовать"
@@ -5952,8 +6258,8 @@
   },
   {
    "id": "to_chew",
-   "section": "food",
-   "order": 89,
+   "section": "actions",
+   "order": 20,
    "image": "images/to_chew.webp",
    "text": {
     "ru": "жевать"
@@ -5961,13 +6267,13 @@
    "audio": {
     "ru": "audio/ru/to_chew.mp3"
    },
-   "pos": "n",
+   "pos": "v",
    "prio": 2
   },
   {
    "id": "to_chop",
    "section": "actions",
-   "order": 18,
+   "order": 21,
    "image": "images/to_chop.webp",
    "text": {
     "ru": "нарезать"
@@ -5981,7 +6287,7 @@
   {
    "id": "to_clean_window",
    "section": "actions",
-   "order": 19,
+   "order": 22,
    "image": "images/to_clean_window.webp",
    "text": {
     "ru": "мыть окно"
@@ -5995,7 +6301,7 @@
   {
    "id": "to_climb_up",
    "section": "actions",
-   "order": 20,
+   "order": 23,
    "image": "images/to_climb_up.webp",
    "text": {
     "ru": "взбираться вверх"
@@ -6009,7 +6315,7 @@
   {
    "id": "to_cover_food",
    "section": "actions",
-   "order": 21,
+   "order": 24,
    "image": "images/to_cover_food.webp",
    "text": {
     "ru": "запекать"
@@ -6023,7 +6329,7 @@
   {
    "id": "to_crawl",
    "section": "actions",
-   "order": 22,
+   "order": 25,
    "image": "images/to_crawl.webp",
    "text": {
     "ru": "ползти"
@@ -6037,7 +6343,7 @@
   {
    "id": "to_crush",
    "section": "actions",
-   "order": 23,
+   "order": 26,
    "image": "images/to_crush.webp",
    "text": {
     "ru": "давить"
@@ -6051,7 +6357,7 @@
   {
    "id": "to_daydream",
    "section": "actions",
-   "order": 24,
+   "order": 27,
    "image": "images/to_daydream.webp",
    "text": {
     "ru": "мечтать"
@@ -6064,8 +6370,8 @@
   },
   {
    "id": "to_drip",
-   "section": "descriptors",
-   "order": 33,
+   "section": "actions",
+   "order": 28,
    "image": "images/to_drip.webp",
    "text": {
     "ru": "капать"
@@ -6073,13 +6379,13 @@
    "audio": {
     "ru": "audio/ru/to_drip.mp3"
    },
-   "pos": "adj",
+   "pos": "v",
    "prio": 2
   },
   {
    "id": "to_drown",
    "section": "actions",
-   "order": 25,
+   "order": 29,
    "image": "images/to_drown.webp",
    "text": {
     "ru": "тонуть"
@@ -6093,10 +6399,10 @@
   {
    "id": "to_dust",
    "section": "actions",
-   "order": 26,
+   "order": 30,
    "image": "images/to_dust.webp",
    "text": {
-    "ru": "пыль"
+    "ru": "вытирать пыль"
    },
    "audio": {
     "ru": "audio/ru/to_dust.mp3"
@@ -6107,7 +6413,7 @@
   {
    "id": "to_escape",
    "section": "actions",
-   "order": 27,
+   "order": 31,
    "image": "images/to_escape.webp",
    "text": {
     "ru": "сбежать"
@@ -6121,7 +6427,7 @@
   {
    "id": "to_fall_off",
    "section": "actions",
-   "order": 28,
+   "order": 32,
    "image": "images/to_fall_off.webp",
    "text": {
     "ru": "падать"
@@ -6135,7 +6441,7 @@
   {
    "id": "to_fry",
    "section": "actions",
-   "order": 29,
+   "order": 33,
    "image": "images/to_fry.webp",
    "text": {
     "ru": "жарить"
@@ -6149,7 +6455,7 @@
   {
    "id": "to_get_dressed",
    "section": "actions",
-   "order": 30,
+   "order": 34,
    "image": "images/to_get_dressed.webp",
    "text": {
     "ru": "одеться"
@@ -6163,7 +6469,7 @@
   {
    "id": "to_go_in",
    "section": "actions",
-   "order": 31,
+   "order": 35,
    "image": "images/to_go_in.webp",
    "text": {
     "ru": "войти"
@@ -6177,7 +6483,7 @@
   {
    "id": "to_grate",
    "section": "actions",
-   "order": 32,
+   "order": 36,
    "image": "images/to_grate.webp",
    "text": {
     "ru": "натирать"
@@ -6191,7 +6497,7 @@
   {
    "id": "to_grow",
    "section": "actions",
-   "order": 33,
+   "order": 37,
    "image": "images/to_grow.webp",
    "text": {
     "ru": "расти"
@@ -6205,7 +6511,7 @@
   {
    "id": "to_hang",
    "section": "actions",
-   "order": 34,
+   "order": 38,
    "image": "images/to_hang.webp",
    "text": {
     "ru": "висеть"
@@ -6218,8 +6524,8 @@
   },
   {
    "id": "to_hear",
-   "section": "body",
-   "order": 24,
+   "section": "actions",
+   "order": 39,
    "image": "images/to_hear.webp",
    "text": {
     "ru": "слышать"
@@ -6227,13 +6533,13 @@
    "audio": {
     "ru": "audio/ru/to_hear.mp3"
    },
-   "pos": "n",
+   "pos": "v",
    "prio": 2
   },
   {
    "id": "to_hold",
    "section": "actions",
-   "order": 35,
+   "order": 40,
    "image": "images/to_hold.webp",
    "text": {
     "ru": "держать"
@@ -6247,7 +6553,7 @@
   {
    "id": "to_knock",
    "section": "actions",
-   "order": 36,
+   "order": 41,
    "image": "images/to_knock.webp",
    "text": {
     "ru": "стучать"
@@ -6261,7 +6567,7 @@
   {
    "id": "to_melt",
    "section": "actions",
-   "order": 37,
+   "order": 42,
    "image": "images/to_melt.webp",
    "text": {
     "ru": "таять"
@@ -6275,7 +6581,7 @@
   {
    "id": "to_move",
    "section": "actions",
-   "order": 38,
+   "order": 43,
    "image": "images/to_move.webp",
    "text": {
     "ru": "двигаться"
@@ -6289,7 +6595,7 @@
   {
    "id": "to_pick",
    "section": "actions",
-   "order": 39,
+   "order": 44,
    "image": "images/to_pick.webp",
    "text": {
     "ru": "выбрать"
@@ -6303,7 +6609,7 @@
   {
    "id": "to_pick_up",
    "section": "actions",
-   "order": 40,
+   "order": 45,
    "image": "images/to_pick_up.webp",
    "text": {
     "ru": "поднять"
@@ -6317,7 +6623,7 @@
   {
    "id": "to_polish_nails",
    "section": "actions",
-   "order": 41,
+   "order": 46,
    "image": "images/to_polish_nails.webp",
    "text": {
     "ru": "маникюр"
@@ -6325,13 +6631,13 @@
    "audio": {
     "ru": "audio/ru/to_polish_nails.mp3"
    },
-   "pos": "v",
+   "pos": "n",
    "prio": 2
   },
   {
    "id": "to_push_down",
    "section": "actions",
-   "order": 42,
+   "order": 47,
    "image": "images/to_push_down.webp",
    "text": {
     "ru": "сжимать"
@@ -6345,7 +6651,7 @@
   {
    "id": "to_put_away",
    "section": "actions",
-   "order": 43,
+   "order": 48,
    "image": "images/to_put_away.webp",
    "text": {
     "ru": "убрать"
@@ -6359,7 +6665,7 @@
   {
    "id": "to_reach_for",
    "section": "actions",
-   "order": 44,
+   "order": 49,
    "image": "images/to_reach_for.webp",
    "text": {
     "ru": "дотянуться"
@@ -6373,7 +6679,7 @@
   {
    "id": "to_rest",
    "section": "actions",
-   "order": 45,
+   "order": 50,
    "image": "images/to_rest.webp",
    "text": {
     "ru": "отдыхать"
@@ -6387,7 +6693,7 @@
   {
    "id": "to_rub",
    "section": "actions",
-   "order": 46,
+   "order": 51,
    "image": "images/to_rub.webp",
    "text": {
     "ru": "тереть"
@@ -6401,7 +6707,7 @@
   {
    "id": "to_scoop",
    "section": "actions",
-   "order": 47,
+   "order": 52,
    "image": "images/to_scoop.webp",
    "text": {
     "ru": "черпать"
@@ -6415,7 +6721,7 @@
   {
    "id": "to_sew",
    "section": "actions",
-   "order": 48,
+   "order": 53,
    "image": "images/to_sew.webp",
    "text": {
     "ru": "шить"
@@ -6429,7 +6735,7 @@
   {
    "id": "to_shave",
    "section": "actions",
-   "order": 49,
+   "order": 54,
    "image": "images/to_shave.webp",
    "text": {
     "ru": "бриться"
@@ -6443,7 +6749,7 @@
   {
    "id": "to_shout",
    "section": "actions",
-   "order": 50,
+   "order": 55,
    "image": "images/to_shout.webp",
    "text": {
     "ru": "кричать"
@@ -6457,7 +6763,7 @@
   {
    "id": "to_smear",
    "section": "actions",
-   "order": 51,
+   "order": 56,
    "image": "images/to_smear.webp",
    "text": {
     "ru": "мазать"
@@ -6471,7 +6777,7 @@
   {
    "id": "to_stamp",
    "section": "actions",
-   "order": 52,
+   "order": 57,
    "image": "images/to_stamp.webp",
    "text": {
     "ru": "топать"
@@ -6485,7 +6791,7 @@
   {
    "id": "to_stroke",
    "section": "actions",
-   "order": 53,
+   "order": 58,
    "image": "images/to_stroke.webp",
    "text": {
     "ru": "гладить"
@@ -6499,7 +6805,7 @@
   {
    "id": "to_study",
    "section": "actions",
-   "order": 54,
+   "order": 59,
    "image": "images/to_study.webp",
    "text": {
     "ru": "учиться"
@@ -6513,7 +6819,7 @@
   {
    "id": "to_tidy_up",
    "section": "actions",
-   "order": 55,
+   "order": 60,
    "image": "images/to_tidy_up.webp",
    "text": {
     "ru": "прибраться"
@@ -6527,7 +6833,7 @@
   {
    "id": "to_trace",
    "section": "actions",
-   "order": 56,
+   "order": 61,
    "image": "images/to_trace.webp",
    "text": {
     "ru": "обвести"
@@ -6541,7 +6847,7 @@
   {
    "id": "to_undress",
    "section": "actions",
-   "order": 57,
+   "order": 62,
    "image": "images/to_undress.webp",
    "text": {
     "ru": "раздеться"
@@ -6554,8 +6860,8 @@
   },
   {
    "id": "to_vomit",
-   "section": "health",
-   "order": 6,
+   "section": "actions",
+   "order": 63,
    "image": "images/to_vomit.webp",
    "text": {
     "ru": "рвать"
@@ -6563,13 +6869,13 @@
    "audio": {
     "ru": "audio/ru/to_vomit.mp3"
    },
-   "pos": "n",
+   "pos": "v",
    "prio": 2
   },
   {
    "id": "to_wash_face",
    "section": "actions",
-   "order": 58,
+   "order": 64,
    "image": "images/to_wash_face.webp",
    "text": {
     "ru": "мыть лицо"
@@ -6583,7 +6889,7 @@
   {
    "id": "to_wash_up",
    "section": "actions",
-   "order": 59,
+   "order": 65,
    "image": "images/to_wash_up.webp",
    "text": {
     "ru": "вымыть"
@@ -6597,7 +6903,7 @@
   {
    "id": "to_weigh_person",
    "section": "actions",
-   "order": 60,
+   "order": 66,
    "image": "images/to_weigh_person.webp",
    "text": {
     "ru": "взвеситься"
@@ -6610,8 +6916,8 @@
   },
   {
    "id": "to_write",
-   "section": "social",
-   "order": 1,
+   "section": "actions",
+   "order": 67,
    "image": "images/to_write.webp",
    "text": {
     "ru": "написать"
@@ -6619,13 +6925,13 @@
    "audio": {
     "ru": "audio/ru/to_write.mp3"
    },
-   "pos": "interj",
+   "pos": "v",
    "prio": 2
   },
   {
    "id": "to_yawn",
    "section": "actions",
-   "order": 61,
+   "order": 68,
    "image": "images/to_yawn.webp",
    "text": {
     "ru": "зевать"
@@ -6639,7 +6945,7 @@
   {
    "id": "toad",
    "section": "animals",
-   "order": 45,
+   "order": 36,
    "image": "images/toad.webp",
    "text": {
     "ru": "жаба"
@@ -6653,7 +6959,7 @@
   {
    "id": "toast",
    "section": "dishes",
-   "order": 17,
+   "order": 2,
    "image": "images/toast.webp",
    "text": {
     "ru": "тост"
@@ -6666,8 +6972,8 @@
   },
   {
    "id": "toaster",
-   "section": "dishes",
-   "order": 18,
+   "section": "tableware",
+   "order": 15,
    "image": "images/toaster.webp",
    "text": {
     "ru": "тостер"
@@ -6681,7 +6987,7 @@
   {
    "id": "tomato",
    "section": "food",
-   "order": 90,
+   "order": 66,
    "image": "images/tomato.webp",
    "text": {
     "ru": "помидор"
@@ -6694,8 +7000,8 @@
   },
   {
    "id": "tomato_juice",
-   "section": "food",
-   "order": 91,
+   "section": "drinks",
+   "order": 10,
    "image": "images/tomato_juice.webp",
    "text": {
     "ru": "томатный сок"
@@ -6709,7 +7015,7 @@
   {
    "id": "tomato_soup",
    "section": "food",
-   "order": 92,
+   "order": 67,
    "image": "images/tomato_soup.webp",
    "text": {
     "ru": "томатный суп"
@@ -6736,11 +7042,11 @@
   },
   {
    "id": "trainers",
-   "section": "clothes",
-   "order": 26,
+   "section": "shoes",
+   "order": 2,
    "image": "images/trainers.webp",
    "text": {
-    "ru": "кросовки"
+    "ru": "кроссовки"
    },
    "audio": {
     "ru": "audio/ru/trainers.mp3"
@@ -6751,7 +7057,7 @@
   {
    "id": "ugly",
    "section": "descriptors",
-   "order": 34,
+   "order": 33,
    "image": "images/ugly.webp",
    "text": {
     "ru": "уродливый"
@@ -6765,7 +7071,7 @@
   {
    "id": "unitaz",
    "section": "household",
-   "order": 26,
+   "order": 28,
    "image": "images/unitaz.webp",
    "text": {
     "ru": "Унитаз"
@@ -6779,7 +7085,7 @@
   {
    "id": "uranus",
    "section": "outside",
-   "order": 11,
+   "order": 16,
    "image": "images/uranus.webp",
    "text": {
     "ru": "уран"
@@ -6793,7 +7099,7 @@
   {
    "id": "varnish",
    "section": "household",
-   "order": 27,
+   "order": 29,
    "image": "images/varnish.webp",
    "text": {
     "ru": "лак"
@@ -6805,9 +7111,23 @@
    "prio": 2
   },
   {
+   "id": "vase",
+   "section": "household",
+   "order": 30,
+   "image": "images/vase.webp",
+   "text": {
+    "ru": "ваза"
+   },
+   "audio": {
+    "ru": "audio/ru/vase.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "vegetable_soup",
    "section": "food",
-   "order": 93,
+   "order": 68,
    "image": "images/vegetable_soup.webp",
    "text": {
     "ru": "овощной суп"
@@ -6819,23 +7139,9 @@
    "prio": 2
   },
   {
-   "id": "verbs_collective",
-   "section": "actions",
-   "order": 62,
-   "image": "images/verbs_collective.webp",
-   "text": {
-    "ru": "глаголы"
-   },
-   "audio": {
-    "ru": "audio/ru/verbs_collective.mp3"
-   },
-   "pos": "v",
-   "prio": 2
-  },
-  {
    "id": "vest",
    "section": "clothes",
-   "order": 27,
+   "order": 20,
    "image": "images/vest.webp",
    "text": {
     "ru": "майка"
@@ -6848,8 +7154,8 @@
   },
   {
    "id": "visor",
-   "section": "clothes",
-   "order": 28,
+   "section": "headwear",
+   "order": 5,
    "image": "images/visor.webp",
    "text": {
     "ru": "козырёк"
@@ -6862,8 +7168,8 @@
   },
   {
    "id": "wafer",
-   "section": "food",
-   "order": 94,
+   "section": "desserts",
+   "order": 14,
    "image": "images/wafer.webp",
    "text": {
     "ru": "вафля"
@@ -6877,7 +7183,7 @@
   {
    "id": "waistcoat",
    "section": "clothes",
-   "order": 29,
+   "order": 21,
    "image": "images/waistcoat.webp",
    "text": {
     "ru": "жилет"
@@ -6891,7 +7197,7 @@
   {
    "id": "walrus",
    "section": "animals",
-   "order": 46,
+   "order": 37,
    "image": "images/walrus.webp",
    "text": {
     "ru": "морж"
@@ -6904,8 +7210,8 @@
   },
   {
    "id": "wasp",
-   "section": "animals",
-   "order": 47,
+   "section": "insects",
+   "order": 5,
    "image": "images/wasp.webp",
    "text": {
     "ru": "оса"
@@ -6917,9 +7223,23 @@
    "prio": 2
   },
   {
+   "id": "watering_can",
+   "section": "outside",
+   "order": 17,
+   "image": "images/watering_can.webp",
+   "text": {
+    "ru": "лейка"
+   },
+   "audio": {
+    "ru": "audio/ru/watering_can.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "watermelon",
    "section": "food",
-   "order": 95,
+   "order": 69,
    "image": "images/watermelon.webp",
    "text": {
     "ru": "арбуз"
@@ -6933,7 +7253,7 @@
   {
    "id": "wet",
    "section": "descriptors",
-   "order": 35,
+   "order": 34,
    "image": "images/wet.webp",
    "text": {
     "ru": "мокрый"
@@ -6942,6 +7262,20 @@
     "ru": "audio/ru/wet.mp3"
    },
    "pos": "adj",
+   "prio": 2
+  },
+  {
+   "id": "wheelbarrow",
+   "section": "outside",
+   "order": 18,
+   "image": "images/wheelbarrow.webp",
+   "text": {
+    "ru": "тачка"
+   },
+   "audio": {
+    "ru": "audio/ru/wheelbarrow.mp3"
+   },
+   "pos": "n",
    "prio": 2
   },
   {
@@ -6961,13 +7295,27 @@
   {
    "id": "wolf",
    "section": "animals",
-   "order": 48,
+   "order": 38,
    "image": "images/wolf.webp",
    "text": {
     "ru": "волк"
    },
    "audio": {
     "ru": "audio/ru/wolf.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
+   "id": "wool",
+   "section": "household",
+   "order": 31,
+   "image": "images/wool.webp",
+   "text": {
+    "ru": "шерсть"
+   },
+   "audio": {
+    "ru": "audio/ru/wool.mp3"
    },
    "pos": "n",
    "prio": 2
@@ -6988,8 +7336,8 @@
   },
   {
    "id": "yummy",
-   "section": "food",
-   "order": 96,
+   "section": "descriptors",
+   "order": 35,
    "image": "images/yummy.webp",
    "text": {
     "ru": "вкусно"
@@ -6997,13 +7345,13 @@
    "audio": {
     "ru": "audio/ru/yummy.mp3"
    },
-   "pos": "n",
+   "pos": "adv",
    "prio": 2
   },
   {
    "id": "zebra",
    "section": "animals",
-   "order": 49,
+   "order": 39,
    "image": "images/zebra.webp",
    "text": {
     "ru": "зебра"
@@ -7013,6 +7361,677 @@
    },
    "pos": "n",
    "prio": 2
+  }
+ ],
+ "recommendations": [
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.11",
+   "mark": "b",
+   "section": "food"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.11",
+   "mark": "c",
+   "section": "food"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.cog.7",
+   "mark": "c",
+   "section": "food"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.1",
+   "mark": "b",
+   "section": "food"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.1",
+   "mark": "c",
+   "section": "food"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.2",
+   "mark": "b",
+   "section": "food"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.2",
+   "mark": "c",
+   "section": "food"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.3",
+   "mark": "b",
+   "section": "food"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.3",
+   "mark": "c",
+   "section": "food"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.4",
+   "mark": "b",
+   "section": "food"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.4",
+   "mark": "c",
+   "section": "food"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.11",
+   "mark": "b",
+   "section": "household"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.11",
+   "mark": "c",
+   "section": "household"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.8",
+   "mark": "b",
+   "section": "household"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.8",
+   "mark": "c",
+   "section": "household"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.11",
+   "mark": "b",
+   "section": "toys_games"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.11",
+   "mark": "c",
+   "section": "toys_games"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.11",
+   "mark": "b",
+   "section": "body"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.11",
+   "mark": "c",
+   "section": "body"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.10",
+   "mark": "c",
+   "section": "family"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.5",
+   "mark": "c",
+   "section": "family"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.21",
+   "mark": "b",
+   "section": "animals"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.21",
+   "mark": "c",
+   "section": "animals"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.20",
+   "mark": "c",
+   "section": "animals"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.13",
+   "mark": "b",
+   "section": "actions"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.13",
+   "mark": "c",
+   "section": "actions"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.22",
+   "mark": "b",
+   "section": "actions"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.22",
+   "mark": "c",
+   "section": "actions"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.17",
+   "mark": "b",
+   "section": "feelings"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.17",
+   "mark": "c",
+   "section": "feelings"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.soc.2",
+   "mark": "b",
+   "section": "feelings"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.soc.2",
+   "mark": "c",
+   "section": "feelings"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.8",
+   "mark": "b",
+   "section": "dishes"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.comm.8",
+   "mark": "c",
+   "section": "dishes"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.1",
+   "mark": "b",
+   "section": "dishes"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.1",
+   "mark": "c",
+   "section": "dishes"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.2",
+   "mark": "b",
+   "section": "dishes"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.2",
+   "mark": "c",
+   "section": "dishes"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.3",
+   "mark": "b",
+   "section": "dishes"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.3",
+   "mark": "c",
+   "section": "dishes"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.4",
+   "mark": "b",
+   "section": "dishes"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.4",
+   "mark": "c",
+   "section": "dishes"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.8",
+   "mark": "b",
+   "section": "health_routines"
+  },
+  {
+   "stage": 5,
+   "game": "words",
+   "skill": "5.self.8",
+   "mark": "c",
+   "section": "health_routines"
+  },
+  {
+   "stage": 5,
+   "game": "build",
+   "skill": "5.cog.6",
+   "mark": "b"
+  },
+  {
+   "stage": 5,
+   "game": "build",
+   "skill": "5.cog.6",
+   "mark": "c"
+  },
+  {
+   "stage": 5,
+   "game": "build",
+   "skill": "5.motor.18",
+   "mark": "b"
+  },
+  {
+   "stage": 5,
+   "game": "build",
+   "skill": "5.motor.18",
+   "mark": "c"
+  },
+  {
+   "stage": 4,
+   "game": "words",
+   "section": "food"
+  },
+  {
+   "stage": 4,
+   "game": "words",
+   "section": "household"
+  },
+  {
+   "stage": 4,
+   "game": "words",
+   "section": "family"
+  },
+  {
+   "stage": 4,
+   "game": "words",
+   "section": "toys_games"
+  },
+  {
+   "stage": 6,
+   "game": "words",
+   "section": "food"
+  },
+  {
+   "stage": 6,
+   "game": "words",
+   "section": "household"
+  },
+  {
+   "stage": 6,
+   "game": "words",
+   "section": "toys_games"
+  },
+  {
+   "stage": 6,
+   "game": "words",
+   "section": "body"
+  },
+  {
+   "stage": 6,
+   "game": "words",
+   "section": "family"
+  },
+  {
+   "stage": 6,
+   "game": "words",
+   "section": "animals"
+  },
+  {
+   "stage": 6,
+   "game": "words",
+   "section": "actions"
+  },
+  {
+   "stage": 6,
+   "game": "words",
+   "section": "feelings"
+  },
+  {
+   "stage": 6,
+   "game": "words",
+   "section": "dishes"
+  },
+  {
+   "stage": 7,
+   "game": "words",
+   "section": "food"
+  },
+  {
+   "stage": 7,
+   "game": "words",
+   "section": "household"
+  },
+  {
+   "stage": 7,
+   "game": "words",
+   "section": "toys_games"
+  },
+  {
+   "stage": 7,
+   "game": "words",
+   "section": "body"
+  },
+  {
+   "stage": 7,
+   "game": "words",
+   "section": "family"
+  },
+  {
+   "stage": 7,
+   "game": "words",
+   "section": "animals"
+  },
+  {
+   "stage": 7,
+   "game": "words",
+   "section": "actions"
+  },
+  {
+   "stage": 7,
+   "game": "words",
+   "section": "feelings"
+  },
+  {
+   "stage": 7,
+   "game": "words",
+   "section": "dishes"
+  },
+  {
+   "stage": 7,
+   "game": "words",
+   "section": "clothes"
+  },
+  {
+   "stage": 7,
+   "game": "words",
+   "section": "transport"
+  },
+  {
+   "stage": 7,
+   "game": "words",
+   "section": "furniture"
+  },
+  {
+   "stage": 7,
+   "game": "build"
+  },
+  {
+   "stage": 8,
+   "game": "guess",
+   "section": "food"
+  },
+  {
+   "stage": 8,
+   "game": "guess",
+   "section": "toys_games"
+  },
+  {
+   "stage": 8,
+   "game": "guess",
+   "section": "animals"
+  },
+  {
+   "stage": 8,
+   "game": "guess",
+   "section": "body"
+  },
+  {
+   "stage": 8,
+   "game": "colors"
+  },
+  {
+   "stage": 9,
+   "game": "guess",
+   "section": "food"
+  },
+  {
+   "stage": 9,
+   "game": "guess",
+   "section": "toys_games"
+  },
+  {
+   "stage": 9,
+   "game": "guess",
+   "section": "animals"
+  },
+  {
+   "stage": 9,
+   "game": "guess",
+   "section": "body"
+  },
+  {
+   "stage": 9,
+   "game": "guess",
+   "section": "family"
+  },
+  {
+   "stage": 9,
+   "game": "guess",
+   "section": "household"
+  },
+  {
+   "stage": 9,
+   "game": "guess",
+   "section": "dishes"
+  },
+  {
+   "stage": 9,
+   "game": "school"
+  },
+  {
+   "stage": 9,
+   "game": "emotions"
+  },
+  {
+   "stage": 10,
+   "game": "guess",
+   "section": "food"
+  },
+  {
+   "stage": 10,
+   "game": "guess",
+   "section": "toys_games"
+  },
+  {
+   "stage": 10,
+   "game": "guess",
+   "section": "animals"
+  },
+  {
+   "stage": 10,
+   "game": "guess",
+   "section": "body"
+  },
+  {
+   "stage": 10,
+   "game": "guess",
+   "section": "family"
+  },
+  {
+   "stage": 10,
+   "game": "guess",
+   "section": "household"
+  },
+  {
+   "stage": 10,
+   "game": "guess",
+   "section": "dishes"
+  },
+  {
+   "stage": 10,
+   "game": "guess",
+   "section": "clothes"
+  },
+  {
+   "stage": 10,
+   "game": "guess",
+   "section": "descriptors"
+  },
+  {
+   "stage": 10,
+   "game": "guess",
+   "section": "core_verbs"
+  },
+  {
+   "stage": 10,
+   "game": "stories"
+  },
+  {
+   "stage": 10,
+   "game": "school"
+  },
+  {
+   "stage": 11,
+   "game": "guess",
+   "section": "food"
+  },
+  {
+   "stage": 11,
+   "game": "guess",
+   "section": "toys_games"
+  },
+  {
+   "stage": 11,
+   "game": "guess",
+   "section": "animals"
+  },
+  {
+   "stage": 11,
+   "game": "guess",
+   "section": "body"
+  },
+  {
+   "stage": 11,
+   "game": "guess",
+   "section": "family"
+  },
+  {
+   "stage": 11,
+   "game": "guess",
+   "section": "household"
+  },
+  {
+   "stage": 11,
+   "game": "guess",
+   "section": "dishes"
+  },
+  {
+   "stage": 11,
+   "game": "guess",
+   "section": "clothes"
+  },
+  {
+   "stage": 11,
+   "game": "guess",
+   "section": "descriptors"
+  },
+  {
+   "stage": 11,
+   "game": "guess",
+   "section": "core_verbs"
+  },
+  {
+   "stage": 11,
+   "game": "guess",
+   "section": "places"
+  },
+  {
+   "stage": 11,
+   "game": "guess",
+   "section": "pronouns_questions"
+  },
+  {
+   "stage": 11,
+   "game": "guess",
+   "section": "prepositions_quantity"
+  },
+  {
+   "stage": 11,
+   "game": "guess",
+   "section": "time"
+  },
+  {
+   "stage": 11,
+   "game": "guess",
+   "section": "health_routines"
+  },
+  {
+   "stage": 11,
+   "game": "stories"
+  },
+  {
+   "stage": 11,
+   "game": "school"
   }
  ]
 }
