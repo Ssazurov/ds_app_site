@@ -5,7 +5,7 @@ import glob, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TPL = os.path.join(ROOT, '_build')
-CSS_VER = '8'
+CSS_VER = '9'
 
 # какая ссылка меню подсвечивается на странице (по умолчанию – сама страница)
 CURRENT = {'index.html': './', 'guide.html': 'docs.html', 'offer.html': 'docs.html'}
