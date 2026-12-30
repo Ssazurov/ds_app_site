@@ -1,0 +1,103 @@
+<!--
+  Страница купона-подарка.
+  Замените img/gift-coupon.png на свой скриншот купона — любая пропорция, изображение впишется в рамку.
+-->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Подарок ❤</title>
+<style>
+:root {
+  --bg-from: #0a0a1a;
+  --bg-to: #1a0a2e;
+  --gold: #ffd700;
+  --gold-dim: #b8860b;
+  --frame-glow: 0 0 30px 4px rgba(255,215,0,0.4), 0 0 60px 8px rgba(255,140,0,0.2);
+  --snow-color: #fff;
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg-from: #0a0a1a; --bg-to: #1a0a2e; }
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { height: 100%; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: linear-gradient(180deg, var(--bg-from) 0%, var(--bg-to) 100%); color: #fff; overflow: hidden; }
+#snow-canvas { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+main { position: relative; z-index: 10; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: clamp(16px, 4vw, 32px); }
+.coupon-frame { position: relative; max-width: 90vw; max-height: 75vh; width: auto; height: auto; }
+.coupon-frame img { display: block; max-width: 100%; max-height: 70vh; width: auto; height: auto; object-fit: contain; border-radius: 12px; border: 4px solid var(--gold); box-shadow: var(--frame-glow), 0 16px 48px rgba(0,0,0,0.5); background: #0a0a1a; }
+.caption { margin-top: clamp(16px, 4vw, 24px); font-size: clamp(1rem, 3vw, 1.5rem); font-weight: 300; text-align: center; color: var(--gold); text-shadow: 0 0 12px rgba(255,215,0,0.6), 0 2px 8px rgba(0,0,0,0.5); letter-spacing: 0.05em; animation: caption-pulse 3s ease-in-out infinite; }
+@keyframes caption-pulse { 0%,100% { opacity: 0.9; text-shadow: 0 0 12px rgba(255,215,0,0.6), 0 2px 8px rgba(0,0,0,0.5); } 50% { opacity: 1; text-shadow: 0 0 20px rgba(255,215,0,0.9), 0 2px 8px rgba(0,0,0,0.5); } }
+@media (prefers-reduced-motion: reduce) {
+  #snow-canvas { display: none !important; }
+  .caption { animation: none !important; opacity: 1; }
+}
+</style>
+</head>
+<body>
+<canvas id="snow-canvas" aria-hidden="true"></canvas>
+<main>
+  <div class="coupon-frame">
+    <img src="img/gift-coupon.png" alt="Подарочный купон" loading="eager">
+  </div>
+  <p class="caption">С любовью ❤</p>
+</main>
+<script>
+// Lightweight snow, respects prefers-reduced-motion
+const canvas = document.getElementById('snow-canvas');
+const ctx = canvas.getContext('2d');
+let flakes = [], raf, prefersReduced = false;
+function init() {
+  prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (prefersReduced) { canvas.style.display = 'none'; return; }
+  resize();
+  createFlakes(50);
+  loop();
+}
+function resize() {
+  canvas.width = window.innerWidth * devicePixelRatio;
+  canvas.height = window.innerHeight * devicePixelRatio;
+  canvas.style.width = window.innerWidth + 'px';
+  canvas.style.height = window.innerHeight + 'px';
+  ctx.scale(devicePixelRatio, devicePixelRatio);
+}
+function createFlakes(n) {
+  flakes = [];
+  for (let i = 0; i < n; i++) {
+    flakes.push({
+      x: Math.random() * window.innerWidth,
+      y: Math.random() * window.innerHeight,
+      r: Math.random() * 1.5 + 0.5,
+      speed: Math.random() * 0.6 + 0.2,
+      drift: (Math.random() - 0.5) * 0.4,
+      opacity: Math.random() * 0.5 + 0.15
+    });
+  }
+}
+function loop() {
+  if (prefersReduced) return;
+  ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+  ctx.fillStyle = '#fff';
+  for (const f of flakes) {
+    ctx.globalAlpha = f.opacity;
+    ctx.beginPath();
+    ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+    ctx.fill();
+    f.y += f.speed;
+    f.x += f.drift;
+    if (f.y > window.innerHeight) { f.y = -5; f.x = Math.random() * window.innerWidth; }
+    if (f.x > window.innerWidth) f.x = 0;
+    if (f.x < 0) f.x = window.innerWidth;
+  }
+  ctx.globalAlpha = 1;
+  raf = requestAnimationFrame(loop);
+}
+window.addEventListener('resize', () => { resize(); createFlakes(50); });
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', init);
+} else {
+  init();
+}
+</script>
+</body>
+</html>
