@@ -1898,7 +1898,10 @@ rmSave.addEventListener('click', async () => {
   clone.classList.remove('lit');
   document.getElementById('top-plate').appendChild(clone);
   const plate = document.getElementById('top-plate');
-  // плашка обновляется в rAF-цикле — надёжнее, чем scroll-событие
+  window.addEventListener('scroll', () => {
+    plate.classList.toggle('show', window.scrollY > 90);
+  }, { passive: true });
+  // страховка: не во всех вьюерах scroll-событие доезжает — проверяем ещё и в rAF-цикле
   const plateTick = () => {
     plate.classList.toggle('show', window.scrollY > 90);
     requestAnimationFrame(plateTick);
