@@ -236,6 +236,29 @@ h1 .cap-o.c2::after { --ball: url("data:image/svg+xml,%3Csvg xmlns='http://www.w
 #coupon-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #0a0a1a; }
 #coupon-close { position: absolute; top: 10px; right: 12px; z-index: 2; width: 44px; height: 44px; border-radius: 50%; border: 2px solid #e8b84b; background: rgba(18,18,36,0.85); color: #fff; font-size: 18px; line-height: 1; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,0.55); }
 #coupon-close:hover { transform: scale(1.1); box-shadow: 0 0 16px rgba(255,215,0,0.55); }
+/* кнопка мастера — под перемешиванием, с лёгким переливом */
+#tour-btn { position: fixed; top: calc(max(12px, 2vh) + 280px); right: max(12px, 2vw); z-index: 61; width: 46px; height: 46px; border-radius: 50%; border: 2px solid #ffd88a; color: #fff; font-size: 19px; line-height: 1; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,0.55), 0 0 12px rgba(255,215,0,0.35); background: linear-gradient(115deg, rgba(18,18,36,0.88) 28%, rgba(255,230,150,0.45) 43%, rgba(255,255,255,0.85) 50%, rgba(255,230,150,0.45) 57%, rgba(18,18,36,0.88) 72%) 0 0 / 300% 100%; animation: tour-shimmer 3.2s ease-in-out infinite; transition: transform 0.2s ease, box-shadow 0.2s ease; touch-action: manipulation; }
+#tour-btn:hover { transform: scale(1.1); box-shadow: 0 0 18px rgba(255,215,0,0.7); }
+@keyframes tour-shimmer { 0%, 100% { background-position: 100% 0; box-shadow: 0 4px 14px rgba(0,0,0,0.55), 0 0 10px rgba(255,215,0,0.3); } 50% { background-position: 0% 0; box-shadow: 0 4px 14px rgba(0,0,0,0.55), 0 0 18px rgba(255,225,140,0.7); } }
+/* мастер по сайту: затемнение, подсветка цели и подсказка */
+html.tour-open, html.tour-open body { overflow: hidden; }
+#tour-root { position: fixed; inset: 0; z-index: 400; display: none; }
+#tour-root.open { display: block; }
+#tour-blocker { position: absolute; inset: 0; }
+#tour-spot { position: fixed; border: 2px solid #ffd86b; border-radius: 14px; box-shadow: 0 0 0 9999px rgba(4,4,12,0.78), 0 0 22px rgba(255,215,0,0.65); transition: top 0.25s ease, left 0.25s ease, width 0.25s ease, height 0.25s ease, border-radius 0.25s ease; pointer-events: none; }
+#tour-tip { position: fixed; width: min(340px, calc(100vw - 24px)); padding: 16px 18px 14px; border-radius: 16px; border: 2px solid #e8b84b; background: linear-gradient(180deg, #1d1732, #141024); box-shadow: 0 20px 60px rgba(0,0,0,0.7), 0 0 30px rgba(255,215,0,0.18); color: #fff; transition: top 0.2s ease, left 0.2s ease; }
+#tour-step { font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; color: #9fdcff; margin-bottom: 4px; }
+#tour-title { font-size: 1.12rem; color: #f6d98a; margin-bottom: 6px; }
+#tour-text { font-size: 0.92rem; line-height: 1.5; color: #e8e0ff; }
+#tour-actions { display: flex; align-items: center; gap: 8px; margin-top: 14px; }
+#tour-skip { margin-right: auto; border: none; background: none; color: #9a94b8; font: inherit; font-size: 0.82rem; cursor: pointer; padding: 6px 2px; }
+#tour-skip:hover { color: #fff; }
+#tour-prev, #tour-next { padding: 8px 16px; border-radius: 999px; font: inherit; font-size: 0.86rem; font-weight: 600; cursor: pointer; touch-action: manipulation; transition: transform 0.15s ease, background 0.15s ease; }
+#tour-prev { border: 2px solid #7a94c8; background: rgba(122,148,200,0.12); color: #cfe0ff; }
+#tour-prev:hover { background: rgba(122,148,200,0.28); }
+#tour-prev[hidden] { display: none; }
+#tour-next { border: 2px solid #e8b84b; background: rgba(255,215,0,0.16); color: #ffe9b3; }
+#tour-next:hover { background: rgba(255,215,0,0.3); transform: scale(1.04); }
 @media (prefers-reduced-motion: reduce) {
   /* прячем только снег: на confetti-канвасе летят игровые снежки — без него поздравление не выиграть */
   #snow-canvas { display: none !important; }
@@ -343,6 +366,7 @@ html.loading, html.loading body { overflow: hidden; }
 <button id="music-toggle" type="button" aria-label="Включить музыку" aria-pressed="false" title="Включить музыку 🎵">🎵</button>
 <button id="share-btn" type="button" aria-label="Поделиться страницей" title="Поделиться">📤</button>
 <button id="shuffle-photos" aria-label="Перемешать фото" title="Перемешать фото 🔄">🔄</button>
+<button id="tour-btn" type="button" aria-label="Мастер по сайту" title="Мастер по сайту: как всё устроено ❓">❓</button>
 <div id="share-modal" role="dialog" aria-modal="true" aria-label="Поделиться страницей" aria-hidden="true">
   <div class="um-box">
     <button id="sm-close" aria-label="Закрыть">✕</button>
@@ -451,12 +475,13 @@ html.loading, html.loading body { overflow: hidden; }
 @media (max-width: 700px) {
   main { padding-top: 150px; } /* ниже шнура и ряда кнопок */
   #headline { font-size: clamp(1.7rem, 8.5vw, 2.6rem); }
-  #load-photos, #show-rating, #music-toggle, #share-btn, #shuffle-photos { top: 12px; width: 42px; height: 42px; font-size: 18px; }
+  #load-photos, #show-rating, #music-toggle, #share-btn, #shuffle-photos, #tour-btn { top: 12px; width: 42px; height: 42px; font-size: 18px; }
   #load-photos { right: 12px; }
   #show-rating { right: 62px; }
   #music-toggle { right: 112px; }
   #share-btn { right: 162px; }
   #shuffle-photos { right: 212px; }
+  #tour-btn { right: 262px; }
   #top-plate { top: -180px; padding: 60px 8px 6px; }
   #top-plate.show { top: 0; }
   #cannon-zone { right: 12px; bottom: 72px; }
@@ -2541,6 +2566,181 @@ if (document.readyState === 'loading') {
   document.getElementById('share-copy').addEventListener('click', copyLink);
   nativeBtn.addEventListener('click', nativeShare);
   window.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('open')) closeShare(); });
+})();
+</script>
+<div id="tour-root" role="dialog" aria-modal="true" aria-label="Мастер по сайту" aria-hidden="true">
+  <div id="tour-blocker"></div>
+  <div id="tour-spot"></div>
+  <div id="tour-tip">
+    <div id="tour-step"></div>
+    <h3 id="tour-title"></h3>
+    <p id="tour-text"></p>
+    <div id="tour-actions">
+      <button id="tour-skip" type="button">Пропустить</button>
+      <button id="tour-prev" type="button">Назад</button>
+      <button id="tour-next" type="button">Далее</button>
+    </div>
+  </div>
+</div>
+<script>
+// --- МАСТЕР ПО САЙТУ: первый визит + кнопка ❓ ---
+(function () {
+  const root = document.getElementById('tour-root');
+  const blocker = document.getElementById('tour-blocker');
+  const spot = document.getElementById('tour-spot');
+  const tip = document.getElementById('tour-tip');
+  const stepEl = document.getElementById('tour-step');
+  const titleEl = document.getElementById('tour-title');
+  const textEl = document.getElementById('tour-text');
+  const prevBtn = document.getElementById('tour-prev');
+  const nextBtn = document.getElementById('tour-next');
+  const skipBtn = document.getElementById('tour-skip');
+  const openBtn = document.getElementById('tour-btn');
+  const ratingModal = document.getElementById('rating-modal');
+  if (!root || !openBtn) return;
+  const SEEN_KEY = 'nyTourSeen';
+  let index = 0, openedRating = false, active = false, lastFocus = null;
+
+  const steps = [
+    { target: '#collage .photo-frame', fallback: '#collage', place: 'bottom', radius: 12,
+      title: 'Окно с фотографиями',
+      text: 'Кликните по любому фото — оно откроется на весь экран. Сердечко ♥ на снимке ставит лайк, а 🔄 справа сверху перемешивает фотографии.' },
+    { target: '#load-photos', place: 'left', radius: 50,
+      title: 'Свои фотографии',
+      text: 'Кнопка 📁 — выберите папку или фото с телефона, и они появятся в коллаже вместо наших. Кнопка «Сбросить» вернёт наши фото.' },
+    { target: '#reveal-cannon', place: 'left', radius: 50,
+      title: 'Пушка',
+      text: 'Кнопка 🎯 открывает пушку внизу справа. Зажмите, отведите мышь дальше для силы и отпустите — снежок полетит в цель. Попадите в подарок 🎁 — откроется поздравление!' },
+    { target: '#rating-modal .um-desc', place: 'right', radius: 12,
+      title: 'Правила набора очков',
+      text: 'Попадание в подарок 🎁 — +1 очко. Три снежка по снеговику ⛄ — он сдаётся: 20 секунд очки ×2. Сбейте золотую снежинку ✨ — минута очков ×5.',
+      before: () => { if (typeof openRating === 'function') { openRating(); openedRating = true; } } },
+    { target: '#show-rating', place: 'left', radius: 50,
+      title: 'Рейтинг попаданий',
+      text: 'Кнопка 🏆 — таблица лидеров. Впишите имя, фамилию и город, чтобы попасть в рейтинг и видеть свои попадания.' }
+  ];
+
+  function markSeen() {
+    try { localStorage.setItem(SEEN_KEY, '1'); } catch (e) {}
+  }
+  function closeRatingIfNeeded() {
+    if (openedRating && ratingModal && ratingModal.classList.contains('open') && typeof closeRating === 'function') closeRating();
+    openedRating = false;
+  }
+  function clamp(v, min, max) { return Math.max(min, Math.min(max, v)); }
+  function positionTip(rect, place) {
+    const vw = innerWidth, vh = innerHeight, gap = 14, m = 12;
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    const cx = rect.left + rect.width / 2 - w / 2;
+    const cy = rect.top + rect.height / 2 - h / 2;
+    let left, top;
+    if (place === 'left' && rect.left - w - gap >= m) { left = rect.left - w - gap; top = cy; }
+    else if (place === 'right' && rect.left + rect.width + gap + w + m <= vw) { left = rect.left + rect.width + gap; top = cy; }
+    else if (place === 'bottom' && rect.bottom + gap + h + m <= vh) { left = cx; top = rect.bottom + gap; }
+    else if (place === 'top' && rect.top - gap - h >= m) { left = cx; top = rect.top - gap - h; }
+    else if (rect.bottom + gap + h + m <= vh) { left = cx; top = rect.bottom + gap; }
+    else if (rect.top - gap - h >= m) { left = cx; top = rect.top - gap - h; }
+    else if (rect.left - w - gap >= m) { left = rect.left - w - gap; top = cy; }
+    else if (rect.left + rect.width + gap + w + m <= vw) { left = rect.left + rect.width + gap; top = cy; }
+    else { left = (vw - w) / 2; top = m + 8; }
+    tip.style.left = clamp(left, m, vw - w - m) + 'px';
+    tip.style.top = clamp(top, m, vh - h - m) + 'px';
+  }
+  let ro = null, layoutToken = 0;
+  function layoutStep() {
+    const st = steps[index];
+    if (!st) return;
+    let el = document.querySelector(st.target) || (st.fallback && document.querySelector(st.fallback));
+    if (!el) el = document.getElementById('headline');
+    if (!el) return;
+    const r = el.getBoundingClientRect();
+    const pad = st.radius === 50 ? 6 : 8;
+    spot.style.left = Math.max(0, r.left - pad) + 'px';
+    spot.style.top = Math.max(0, r.top - pad) + 'px';
+    spot.style.width = (r.width + pad * 2) + 'px';
+    spot.style.height = (r.height + pad * 2) + 'px';
+    spot.style.borderRadius = st.radius === 50 ? '50%' : st.radius + 'px';
+    positionTip(r, st.place);
+  }
+  function watchLayout(el) {
+    if (!window.ResizeObserver) return;
+    if (!ro) ro = new ResizeObserver(() => { if (active) layoutStep(); });
+    ro.disconnect();
+    ro.observe(el);
+    const box = el.closest('.um-box'); // модалка меняет высоту после загрузки рейтинга — рамка должна пересчитаться
+    if (box && box !== el) ro.observe(box);
+  }
+  function showStep(i, scroll) {
+    if (i < 0 || i >= steps.length) return;
+    if (index !== 3 || i !== 3) closeRatingIfNeeded();
+    index = i;
+    const st = steps[i];
+    if (st.before) st.before();
+    stepEl.textContent = 'Шаг ' + (i + 1) + ' из ' + steps.length;
+    titleEl.textContent = st.title;
+    textEl.textContent = st.text;
+    prevBtn.hidden = i === 0;
+    nextBtn.textContent = i === steps.length - 1 ? 'Готово' : 'Далее';
+    const el = document.querySelector(st.target) || (st.fallback && document.querySelector(st.fallback));
+    if (el) watchLayout(el);
+    if (scroll && el && !el.closest('#rating-modal') && !/^(fixed)$/.test(getComputedStyle(el).position)) {
+      const r = el.getBoundingClientRect();
+      if (r.top < 0 || r.bottom > innerHeight) el.scrollIntoView({ block: 'center', behavior: 'auto' });
+    }
+    const token = ++layoutToken;
+    requestAnimationFrame(() => requestAnimationFrame(layoutStep));
+    [150, 450, 1000].forEach(ms => setTimeout(() => { if (active && token === layoutToken) layoutStep(); }, ms));
+  }
+  function startTour() {
+    if (active) return;
+    active = true;
+    lastFocus = document.activeElement;
+    root.classList.add('open');
+    root.setAttribute('aria-hidden', 'false');
+    document.documentElement.classList.add('tour-open');
+    showStep(0, true);
+    nextBtn.focus({ preventScroll: true });
+  }
+  function endTour() {
+    if (!active) return;
+    active = false;
+    layoutToken++;
+    if (ro) ro.disconnect();
+    closeRatingIfNeeded();
+    root.classList.remove('open');
+    root.setAttribute('aria-hidden', 'true');
+    document.documentElement.classList.remove('tour-open');
+    markSeen();
+    if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+  }
+  function next() { if (index >= steps.length - 1) endTour(); else showStep(index + 1); }
+  function prev() { if (index > 0) showStep(index - 1); }
+  openBtn.addEventListener('click', startTour);
+  skipBtn.addEventListener('click', endTour);
+  nextBtn.addEventListener('click', next);
+  prevBtn.addEventListener('click', prev);
+  blocker.addEventListener('click', e => e.stopPropagation());
+  document.addEventListener('keydown', e => {
+    if (!active) return;
+    if (e.key === 'Escape') { e.preventDefault(); endTour(); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); next(); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); prev(); }
+  });
+  window.addEventListener('resize', () => { if (active) layoutStep(); });
+  window.addEventListener('scroll', () => { if (active) layoutStep(); }, { passive: true });
+
+  function autoStart() {
+    let seen = false;
+    try { seen = localStorage.getItem(SEEN_KEY) === '1'; } catch (e) {}
+    if (seen) return;
+    const tryStart = () => {
+      const loader = document.getElementById('loader');
+      if (loader || document.querySelectorAll('#collage .photo-frame').length === 0) { setTimeout(tryStart, 250); return; }
+      setTimeout(() => { if (!active && !root.classList.contains('open')) startTour(); }, 350);
+    };
+    setTimeout(tryStart, 300);
+  }
+  autoStart();
 })();
 </script>
 <script src="game2.js"></script>
