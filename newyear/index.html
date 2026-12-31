@@ -3,26 +3,26 @@
   ФОТО: положите файлы в photos/ и перечислите их имена в photos/manifest.json (JSON-массив, порядок = порядок в коллаже).
     Фото можно заменять/добавлять/удалять — страница подстроится сама. Если manifest.json сломан, показывается запасной набор p1..p5.
   ПОДАРОК: замените img/gift-cutout.png на свой прозрачный PNG-вырез, img/gift-coupon.png больше не используется
-    (купон = фото img/coupon-bg.jpg + текст в coupon.html), скриншот подложить не нужно.
+    (поздравление = фото img/coupon-bg.jpg + текст в coupon.html), скриншот подложить не нужно.
     Хотспот: фото выбирается в GIFT.photo (номер по порядку с 0), позиция — GIFT = {x, y, w} (проценты от бокса изображения).
   ЗАГОЛОВОК — в теге h1.
   КЛИК ПО ФОТО — просмотр на весь экран (клик мимо фото или Esc — закрыть).
   ПУШКА: внизу справа, открывается кнопкой 🎯; цельтесь мышью (ствол поворачивается), зажмите на пушке и
     отведите мышь — сила = расстояние, отпустите — снежок летит. Снежки прилипают, где упали, и стираются
-    при закрытии пушки, перемешивании фото или перезагрузке. КУПОН открывается ТОЛЬКО попаданием снежка
+    при закрытии пушки, перемешивании фото или перезагрузке. ПОЗДРАВЛЕНИЕ открывается ТОЛЬКО попаданием снежка
     в подарок (клик по вырезу не работает). Попадание по снеговику: 3 раза — сдаётся, 20 сек очки ×2.
     Раз в 3-4 мин летит ЗОЛОТОЙ снежок: сбейте своим — очки ×5 на минуту.
   ЛАЙКИ: кнопка ♥ на каждом фото (можно снять свой лайк повторным нажатием). Пользователь = UID в cookie
     (ставится молча). Рейтинг хранит api/likes.php в файле likes-data.json рядом с кодом сайта; на статике
     (без PHP) — запасной режим localStorage, только для себя.
-  РЕЙТИНГ: кнопка 🏆 — своё имя/фамилия/город + таблица лидеров. Каждое попадание снежком в купон = +1
+  РЕЙТИНГ: кнопка 🏆 — своё имя/фамилия/город + таблица лидеров. Каждое попадание снежком в поздравление = +1
     в api/game.php (файл game-data.json рядом с кодом); на статике — localStorage, только для себя.
     Бонусы: 3 снежка по снеговику — он сдаётся (×2 на 20 сек); раз в 30-80 сек летит золотая снежинка —
     сбейте своей (×5 на минуту).
   СВОИ ФОТО: кнопка 📁 в правом верхнем углу — выбрать папку (на телефоне — фото из галереи), фото подставятся
     в коллаж вместо наших. Опция «включая поддиректории» (выключена по умолчанию), кнопка «Сбросить» возвращает наши фото.
   МУЗЫКА: кнопка 🎵 под рейтингом включает/выключает бесконечный синтез Jingle Bells (челеста + бубенцы +
-    арфа, Web Audio API, без аудиофайлов, +6 полутонов от исходной тональности). Купонная метка на фото —
+    арфа, Web Audio API, без аудиофайлов, +6 полутонов от исходной тональности). Поздравительная метка на фото —
     прицел (SVG-крестик).
   ПОДЕЛИТЬСЯ: кнопка 📤 — модалка с QR-кодом (qr.png), нативной отправкой и копированием ссылки.
   QR: qr.png ведёт на https://newyear.worldsunpeople.ru/, в центре — фото img/qr_photo.jpg.
@@ -33,14 +33,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>С Новым годом, любимая!</title>
-<meta name="description" content="Новогодняя страница-подарок: коллаж с фото, снежки, купон и сюрприз.">
+<meta name="description" content="Новогодняя страница-подарок: коллаж с фото, снежки, поздравление и сюрприз.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0a0a1a">
 <link rel="canonical" href="https://newyear.worldsunpeople.ru/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://newyear.worldsunpeople.ru/">
 <meta property="og:title" content="С Новым годом, любимая!">
-<meta property="og:description" content="Новогодняя страница-подарок: коллаж с фото, снежки и купон.">
+<meta property="og:description" content="Новогодняя страница-подарок: коллаж с фото, снежки и поздравление.">
 <meta property="og:image" content="https://newyear.worldsunpeople.ru/img/qr_photo.jpg">
 <link rel="icon" type="image/webp" href="img/i.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -230,14 +230,14 @@ h1 .cap-o.c2::after { --ball: url("data:image/svg+xml,%3Csvg xmlns='http://www.w
 #lightbox { position: fixed; inset: 0; z-index: 150; background: rgba(4, 4, 12, 0.88); display: none; align-items: center; justify-content: center; cursor: zoom-out; }
 #lightbox.open { display: flex; }
 #lightbox img { max-width: 96vw; max-height: 96vh; border: 10px solid #fff; border-radius: 3px; box-shadow: 0 24px 80px rgba(0, 0, 0, 0.7); cursor: default; }
-/* купон: полноэкранный overlay вместо window.open — телефонные браузеры блокируют popup, открытый из цикла анимации */
+/* поздравление: полноэкранный overlay вместо window.open — телефонные браузеры блокируют popup, открытый из цикла анимации */
 #coupon-modal { position: fixed; inset: 0; z-index: 180; background: rgba(4,4,12,0.92); display: none; }
 #coupon-modal.open { display: block; }
 #coupon-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #0a0a1a; }
 #coupon-close { position: absolute; top: 10px; right: 12px; z-index: 2; width: 44px; height: 44px; border-radius: 50%; border: 2px solid #e8b84b; background: rgba(18,18,36,0.85); color: #fff; font-size: 18px; line-height: 1; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,0.55); }
 #coupon-close:hover { transform: scale(1.1); box-shadow: 0 0 16px rgba(255,215,0,0.55); }
 @media (prefers-reduced-motion: reduce) {
-  /* прячем только снег: на confetti-канвасе летят игровые снежки — без него купон не выиграть */
+  /* прячем только снег: на confetti-канвасе летят игровые снежки — без него поздравление не выиграть */
   #snow-canvas { display: none !important; }
   .photo-frame, #pull-cord, #pull-bead, #gift-cutout, .gift-ring, #pull-hint { animation: none !important; transition: none !important; }
   h1.lit { animation: none !important; }
@@ -388,9 +388,9 @@ html.loading, html.loading body { overflow: hidden; }
 </div>
 <input type="file" id="um-input" webkitdirectory multiple hidden aria-hidden="true">
 <div id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фото"><img alt=""></div>
-<div id="coupon-modal" role="dialog" aria-modal="true" aria-label="Подарочный купон" aria-hidden="true">
-  <button id="coupon-close" aria-label="Закрыть купон">✕</button>
-  <iframe id="coupon-frame" title="Подарочный купон"></iframe>
+<div id="coupon-modal" role="dialog" aria-modal="true" aria-label="Подарочное поздравление" aria-hidden="true">
+  <button id="coupon-close" aria-label="Закрыть поздравление">✕</button>
+  <iframe id="coupon-frame" title="Подарочное поздравление"></iframe>
 </div>
 <div id="cannon-zone" aria-hidden="true">
   <div id="cannon" role="button" aria-label="Пушка: целься мышью, зажми и держи — сила задаётся расстоянием мыши от пушки, отпусти — снежок летит. Попади в подарок!">
@@ -656,7 +656,7 @@ let confettiCtx, confettiParticles = [], fxRAF, fxActive = false, fxScale = 1;
 let snowballs = [];
 function initConfetti() {
   // канвас создаём всегда: иначе при «уменьшить движение» confettiCtx не определён,
-  // выстрел пушки роняет fxLoop и купон нельзя выиграть
+  // выстрел пушки роняет fxLoop и поздравление нельзя выиграть
   confettiCtx = confettiCanvas.getContext('2d');
   resizeConfetti();
   resizeStuck();
@@ -1034,7 +1034,7 @@ function fxLoop(now) {
           }
         }
       } else {
-        // снеговик защищает купон: снежок, пролетевший через него, засчитывается как попадание по нему
+        // снеговик защищает поздравление: снежок, пролетевший через него, засчитывается как попадание по нему
         const man = document.getElementById('snowman');
         const mr = man.getBoundingClientRect();
         if (b.x > mr.left && b.x < mr.right && b.y > mr.top && b.y < mr.bottom + 10) { hitSnowman(b); continue; }
@@ -1638,7 +1638,7 @@ function renderCollage(list) {
       d.appendChild(like);
     }
     d.addEventListener('click', e => {
-      openLightbox(full); // купон открывается только попаданием снежка, клик по фото = лайтбокс
+      openLightbox(full); // поздравление открывается только попаданием снежка, клик по фото = лайтбокс
     });
     d.appendChild(img);
     collage.appendChild(d);
@@ -1705,7 +1705,7 @@ window.addEventListener('load', positionGiftHotspot);
 const couponModal = document.getElementById('coupon-modal');
 const couponFrame = document.getElementById('coupon-frame');
 function openGift() {
-  // купон показываем в полноэкранном overlay: window.open из rAF-цикла (onGiftHit -> fxLoop)
+  // поздравление показываем в полноэкранном overlay: window.open из rAF-цикла (onGiftHit -> fxLoop)
   // телефонные браузеры считают не жестом и блокируют
   // грузим лениво; через srcdoc, потому что сервер запрещает фреймы (X-Frame-Options: DENY)
   if (!couponFrame.srcdoc && !couponFrame.getAttribute('src')) fetch('coupon.html')
@@ -1919,7 +1919,7 @@ function fire(pw) {
 
 // --- БОНУСЫ: множители очков ---
 let mult = 1, multUntil = 0, multTimer = null, goldTimer = null, smHits = 0, smBubbleTimer = null;
-const SM_PHRASES = ['Эй! По купону бейте!', 'Ай, холодно!', 'Я мирный снеговик!', 'За это мстить!', 'Ой… моя морковка!'];
+const SM_PHRASES = ['Эй! По поздравлению бейте!', 'Ай, холодно!', 'Я мирный снеговик!', 'За это мстить!', 'Ой… моя морковка!'];
 function multiplier() { return performance.now() < multUntil ? mult : 1; }
 function showToast(text, ms) {
   let t = document.getElementById('fx-toast');
@@ -1959,7 +1959,7 @@ function setMultiplier(n, ms, label) {
     }
   }
 }
-function hitSnowman(b) { // снеговик защищает купон: каждый 3-й удар — сдаётся
+function hitSnowman(b) { // снеговик защищает поздравление: каждый 3-й удар — сдаётся
   b.gone = true;
   for (let i = 0; i < 22; i++) addSnowPowder(b.x, b.y, rnd(-3, 3), rnd(-3, 1), rnd(0.8, 2.6), Math.round(rnd(25, 50)));
   const man = document.getElementById('snowman');
@@ -1971,7 +1971,7 @@ function hitSnowman(b) { // снеговик защищает купон: каж
   }
   smHits++;
   if (smHits % 3 === 0) {
-    smBubble('Сдаюсь! Попадания по купону ×2 — 20 секунд!', 4200);
+    smBubble('Сдаюсь! Попадания по поздравлению ×2 — 20 секунд!', 4200);
     window.smPauseThrowUntil = performance.now() + 20000; // снеговик перестаёт бросать, пока «сдался»
     setMultiplier(2, 20000, '×2! Снеговик сдался — 20 секунд двойных очков!');
   } else {
@@ -2057,7 +2057,7 @@ function catchGold(g) {
   setMultiplier(5, 60000, '🎉 ×5! Золотая снежинка поймана — минута пятикратных очков!');
 }
 
-// --- PLAYER: профиль и рейтинг попаданий в купон ---
+// --- PLAYER: профиль и рейтинг попаданий в поздравление ---
 const player = { name: '', surname: '', city: '', hits: 0 };
 const ratingModal = document.getElementById('rating-modal');
 const rmName = document.getElementById('rm-name');
@@ -2085,7 +2085,7 @@ function playerLabel(p) {
   const city = (p.city || '').trim();
   return (fio || 'Гость') + (city ? ' (' + city + ')' : '');
 }
-async function registerHit() { // снежок попал в купон: очки с активным множителем (×2/×5)
+async function registerHit() { // снежок попал в поздравление: очки с активным множителем (×2/×5)
   const n = multiplier();
   loadLocal();
   player.hits += n;
@@ -2118,7 +2118,7 @@ async function gameLoad() {
 }
 async function renderTop() {
   const { online, top } = await gameLoad();
-  rmMine.textContent = 'Мои попадания в купон: ' + player.hits + (online ? '' : ' · офлайн-режим: таблица видна только вам');
+  rmMine.textContent = 'Мои попадания в поздравление: ' + player.hits + (online ? '' : ' · офлайн-режим: таблица видна только вам');
   const my = playerLabel(player);
   rmTable.innerHTML = top.length ? top.map((p, i) => {
     const label = playerLabel(p);
