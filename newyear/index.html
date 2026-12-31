@@ -213,7 +213,7 @@ h1 .cap-o.c2::after { --ball: url("data:image/svg+xml,%3Csvg xmlns='http://www.w
 @keyframes hint-pulse { 0%,100% { opacity: 0.6; transform: translateX(-50%) translateY(0); } 50% { opacity: 1; transform: translateX(-50%) translateY(-3px); } }
 #confetti-canvas, #stuck-canvas { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 50; }
 #reveal-cannon { position: fixed; right: max(12px, 2vw); bottom: max(12px, 2vh); z-index: 61; width: 46px; height: 46px; border-radius: 50%; border: 2px solid #e8b84b; background: rgba(18,18,36,0.78); color: #fff; font-size: 20px; line-height: 1; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,0.55); transition: transform 0.2s ease, box-shadow 0.2s ease; }
-#shuffle-photos { position: fixed; right: max(12px, 2vw); bottom: calc(max(12px, 2vh) + 56px); z-index: 61; width: 46px; height: 46px; border-radius: 50%; border: 2px solid #e8b84b; background: rgba(18,18,36,0.78); color: #fff; font-size: 19px; line-height: 1; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,0.55); transition: transform 0.2s ease, box-shadow 0.2s ease; }
+#shuffle-photos { position: fixed; top: calc(max(12px, 2vh) + 224px); right: max(12px, 2vw); z-index: 61; width: 46px; height: 46px; border-radius: 50%; border: 2px solid #e8b84b; background: rgba(18,18,36,0.78); color: #fff; font-size: 19px; line-height: 1; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,0.55); transition: transform 0.2s ease, box-shadow 0.2s ease; }
 #shuffle-photos:hover { transform: scale(1.1) rotate(180deg); box-shadow: 0 0 16px rgba(255,215,0,0.55); }
 #reveal-cannon:hover { transform: scale(1.1); box-shadow: 0 0 16px rgba(255,215,0,0.55); }
 #cannon-zone { position: fixed; right: max(10px, 2vw); bottom: max(72px, 10vh); z-index: 60; pointer-events: none; opacity: 0; transform: translateY(28px) scale(0.92); transition: opacity 0.35s ease, transform 0.35s ease; }
@@ -221,7 +221,7 @@ h1 .cap-o.c2::after { --ball: url("data:image/svg+xml,%3Csvg xmlns='http://www.w
 #cannon { pointer-events: auto; cursor: grab; touch-action: none; width: clamp(190px, 21vw, 310px); user-select: none; -webkit-user-select: none; }
 #cannon:active { cursor: grabbing; }
 #cannon svg { display: block; width: 100%; height: auto; overflow: visible; }
-#power-meter { position: absolute; left: 50%; top: -76px; transform: translateX(-50%); width: 12px; height: 66px; border: 2px solid #e8b84b; border-radius: 7px; background: rgba(0,0,0,0.5); overflow: hidden; pointer-events: none; opacity: 0; transition: opacity 0.2s ease; }
+#power-meter { position: absolute; right: calc(100% + 10px); top: auto; bottom: 0; width: 12px; height: 66px; border: 2px solid #e8b84b; border-radius: 7px; background: rgba(0,0,0,0.5); overflow: hidden; pointer-events: none; opacity: 0; transition: opacity 0.2s ease; }
 #cannon.charging #power-meter { opacity: 1; }
 #power-fill { position: absolute; bottom: 0; width: 100%; height: 0%; background: linear-gradient(180deg, #ffe066, #ff6b6b); }
 #cannon-hint { position: absolute; right: 0; top: 100%; width: max-content; max-width: 100%; text-align: right; line-height: 1.25; font-size: 0.72rem; color: #ddd; text-shadow: 0 1px 3px rgba(0,0,0,0.85); pointer-events: none; animation: hint-fade 1.5s ease-in-out infinite; transition: opacity 0.4s ease; }
@@ -255,7 +255,7 @@ html.loading, html.loading body { overflow: hidden; }
   background: linear-gradient(rgba(8,8,24,.88), rgba(8,8,24,.35) 38%, rgba(8,8,24,.25) 60%, rgba(8,8,24,.8)); }
 #loader.hide { opacity: 0; pointer-events: none; }
 #loader-title { position: relative; margin: 0; text-align: center; font: 700 clamp(1.6rem, 7.5vw, 3.2rem)/1.3 'Comfortaa', system-ui, sans-serif;
-  color: #ffe9b0; text-shadow: 0 0 18px rgba(255,200,90,.55), 0 2px 6px #000; }
+  color: #4a4a6a; text-shadow: 0 2px 6px #000; }
 #loader-clock { position: relative; width: min(62vw, 34vh, 300px); aspect-ratio: 1; }
 #loader-clock svg { position: relative; width: 100%; height: 100%; display: block; }
 #loader-halo { position: absolute; inset: -28%; border-radius: 50%;
@@ -291,6 +291,7 @@ html.loading, html.loading body { overflow: hidden; }
 (() => {
   const root = document.documentElement, box = document.getElementById('loader');
   const hour = document.getElementById('loader-hour'), min = document.getElementById('loader-min'), arc = document.getElementById('loader-arc');
+  const title = document.getElementById('loader-title');
   root.classList.add('loading');
   let bg = false, fonts = false, shown = 0, last = performance.now();
   const start = last, img = new Image();
@@ -310,6 +311,9 @@ html.loading, html.loading body { overflow: hidden; }
     hour.setAttribute('transform', `rotate(${-30 + 30 * shown} 100 100)`);
     min.setAttribute('transform', `rotate(${360 * shown} 100 100)`);
     arc.style.strokeDashoffset = 515.2 * (1 - shown);
+    const lit = shown * shown * (3 - 2 * shown); // плавно «включаем» надпись от тёмно-серого к золоту
+    title.style.color = `rgb(${Math.round(74 + 181 * lit)}, ${Math.round(74 + 159 * lit)}, ${Math.round(106 + 70 * lit)})`;
+    title.style.textShadow = `0 0 ${18 * lit}px rgba(255,200,90,${0.55 * lit}), 0 2px 6px #000`;
     box.setAttribute('aria-valuenow', Math.round(shown * 100));
     if (shown < 1) return requestAnimationFrame(tick);
     box.classList.add('midnight');
@@ -333,12 +337,12 @@ html.loading, html.loading body { overflow: hidden; }
   <div id="pull-bead"></div>
   <span id="pull-hint">потяни ↓</span>
 </div>
-<button id="shuffle-photos" aria-label="Перемешать фото" title="Перемешать фото 🔄">🔄</button>
 <button id="reveal-cannon" aria-label="Показать пушку" title="Пушка 🎯">🎯</button>
 <button id="load-photos" aria-label="Свои фотографии" title="Свои фотографии 📁">📁</button>
 <button id="show-rating" aria-label="Рейтинг попаданий" title="Рейтинг попаданий 🏆">🏆</button>
 <button id="music-toggle" type="button" aria-label="Включить музыку" aria-pressed="false" title="Включить музыку 🎵">🎵</button>
 <button id="share-btn" type="button" aria-label="Поделиться страницей" title="Поделиться">📤</button>
+<button id="shuffle-photos" aria-label="Перемешать фото" title="Перемешать фото 🔄">🔄</button>
 <div id="share-modal" role="dialog" aria-modal="true" aria-label="Поделиться страницей" aria-hidden="true">
   <div class="um-box">
     <button id="sm-close" aria-label="Закрыть">✕</button>
@@ -447,16 +451,17 @@ html.loading, html.loading body { overflow: hidden; }
 @media (max-width: 700px) {
   main { padding-top: 150px; } /* ниже шнура и ряда кнопок */
   #headline { font-size: clamp(1.7rem, 8.5vw, 2.6rem); }
-  #load-photos, #show-rating, #music-toggle, #share-btn { top: 12px; width: 42px; height: 42px; font-size: 18px; }
+  #load-photos, #show-rating, #music-toggle, #share-btn, #shuffle-photos { top: 12px; width: 42px; height: 42px; font-size: 18px; }
   #load-photos { right: 12px; }
   #show-rating { right: 62px; }
   #music-toggle { right: 112px; }
   #share-btn { right: 162px; }
+  #shuffle-photos { right: 212px; }
   #top-plate { top: -180px; padding: 60px 8px 6px; }
   #top-plate.show { top: 0; }
-  #cannon-zone { right: 66px; bottom: 44px; }
+  #cannon-zone { right: 12px; bottom: 72px; }
   #cannon { width: 170px; }
-  #cannon-hint { font-size: 0.68rem; }
+  #cannon-hint { top: auto; bottom: 100%; margin-bottom: 6px; font-size: 0.68rem; }
   #snowman { width: clamp(84px, 24vw, 120px); }
 }
 /* телефон боком: заголовок между шнуром слева и колонкой кнопок справа */
@@ -466,8 +471,9 @@ html.loading, html.loading body { overflow: hidden; }
 @media (max-height: 500px) and (min-width: 701px) {
   main { padding: 16px 72px 40px 190px; }
   #headline { font-size: 2.2rem; }
-  #cannon-zone { right: 66px; bottom: 44px; }
+  #cannon-zone { right: 12px; bottom: 72px; }
   #cannon { width: 170px; }
+  #cannon-hint { top: auto; bottom: 100%; margin-bottom: 6px; }
 }
 </style>
 <div id="snowman" aria-hidden="true">
@@ -1973,9 +1979,9 @@ function hitSnowman(b) { // снеговик защищает купон: каж
 function scheduleGold() {
   clearTimeout(goldTimer);
   goldTimer = setTimeout(() => {
-    if (!document.hidden && !prefersReduced) spawnGoldBall();
+    if (!document.hidden && !prefersReduced && !snowballs.some(b => b.gold)) spawnGoldBall();
     scheduleGold();
-  }, rnd(30, 80) * 1000); // раз в 30-80 секунд
+  }, rnd(30, 40) * 1000); // раз в 30-40 секунд, и только если в воздухе нет другой золотой снежинки
 }
 function spawnGoldBall() {
   const fromLeft = Math.random() < 0.5;
