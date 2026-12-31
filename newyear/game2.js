@@ -11,12 +11,12 @@ document.head.insertAdjacentHTML('beforeend', '<style>' + [
   '#shl-shield{position:absolute;inset:-12%;pointer-events:none;z-index:3;transform-origin:22% 88%;transform:translateY(26%) rotate(7deg);opacity:0;transition:transform .45s ease,opacity .35s ease}',
   '#shl-shield.shl-up{transform:translateY(0) rotate(-4deg);opacity:1}',
   '#shl-shield svg{width:100%;height:100%;display:block}',
-  '#wnd-flag{position:fixed;width:34px;z-index:70;pointer-events:none;opacity:0;transition:opacity .4s}',
+  '#wnd-flag{position:fixed;width:128px;z-index:70;pointer-events:none;opacity:0;transition:opacity .4s;--wa:6deg;--wd:1.2s}',
   '#wnd-flag.wnd-on{opacity:1}',
-  '#wnd-flag svg{display:block;width:100%;height:auto;animation:wnd-wave 1.2s ease-in-out infinite}',
+  '#wnd-flag svg{display:block;width:100%;height:auto;transform-origin:9px 14px;animation:wnd-wave var(--wd) ease-in-out infinite}',
   '#wnd-flag.wnd-l svg{animation-name:wnd-wave-l}',
-  '@keyframes wnd-wave{0%,100%{transform:rotate(0)}50%{transform:rotate(6deg)}}',
-  '@keyframes wnd-wave-l{0%,100%{transform:scaleX(-1) rotate(0)}50%{transform:scaleX(-1) rotate(6deg)}}',
+  '@keyframes wnd-wave{0%,100%{transform:skewY(calc(var(--wa) * -1))}50%{transform:skewY(var(--wa))}}',
+  '@keyframes wnd-wave-l{0%,100%{transform:scaleX(-1) skewY(calc(var(--wa) * -1))}50%{transform:scaleX(-1) skewY(var(--wa))}}',
   '@media (prefers-reduced-motion: reduce){#shl-shield{transition:none}#wnd-flag svg{animation:none}}'
 ].join('\n') + '</style>');
 
@@ -27,9 +27,10 @@ const NY_SHOVEL_SVG = '<svg viewBox="0 0 100 140" xmlns="http://www.w3.org/2000/
   '<rect x="42" y="104" width="16" height="10" rx="4" fill="#9caf88"/>' + // шалфейная муфта
   '<circle cx="46" cy="24" r="2.2" fill="#b5654a"/><circle cx="58" cy="34" r="2.2" fill="#b5654a"/>' + // кирпичные точки
   '</svg>';
-const NY_FLAG_SVG = '<svg viewBox="0 0 40 46" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">' +
+const NY_FLAG_SVG = '<svg viewBox="0 0 64 46" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">' +
   '<line x1="7" y1="4" x2="7" y2="42" stroke="#a97c50" stroke-width="3.4" stroke-linecap="round"/>' + // древко
-  '<path d="M9 8 Q20 4 34 9 Q33 14 34 19 Q21 24 9 21 Q11 14 9 8 Z" fill="#b5654a" stroke="#9fa0b8" stroke-width="1.6"/>' + // вымпел
+  '<path d="M9 7 Q36 2 62 8 Q60 15 62 22 Q36 28 9 22 Q11 14.5 9 7 Z" fill="#ffc21a" stroke="#d18f00" stroke-width="1.6"/>' + // жёлто-оранжевый вымпел
+  '<text x="36" y="18.5" text-anchor="middle" font-family="Comfortaa,system-ui,sans-serif" font-size="11" font-weight="700" fill="#5b2d00">ветер</text>' + // надпись
   '<circle cx="8" cy="4" r="2.4" fill="#ffd700"/>' + // набалдашник
   '</svg>';
 function NY_makeStarSprite() { // пятиконечная звезда: свечение запечено, в кадре только drawImage
@@ -143,27 +144,32 @@ window.addEventListener('resize', () => { if (cmbBadge.classList.contains('on'))
 // --- B: ВЕТЕР + ПРОГРЕССИЯ ЗОЛОТОЙ + ЗВЁЗДОЧКИ ---
 const _sgb = spawnGoldBall, _cg = catchGold, _dgb = drawGoldBall;
 let wnd = 0, wndUntil = 0, wndLast = 0, wndRAF = 0, wndFlag = null, gldCount = 0, gldLastCatch = 0, strSprite = null;
-function wndPlace() {
+function wndPlace() { // справа, над пушкой (флаг 128×92)
   const r = cannonZone.getBoundingClientRect();
-  wndFlag.style.left = Math.max(8, r.left - 44) + 'px';
-  wndFlag.style.top = Math.max(8, r.top - 42) + 'px';
+  wndFlag.style.left = Math.max(8, r.right - 132) + 'px';
+  wndFlag.style.top = Math.max(8, r.top - 96) + 'px';
 }
 function wndTick(now) { // порыв: сила ветра шарам в полёте (не золотым и не npc)
   const k = frameStep(now, wndLast);
   wndLast = now;
   for (const b of snowballs) if (!b.stuck && !b.gold && !b.npc && !b.gone) b.vx += wnd * k;
-  if (performance.now() < wndUntil && wnd) wndRAF = requestAnimationFrame(wndTick);
-  else {
+  if (performance.now() < wndUntil && wnd) {
+    wndRAF = requestAnimationFrame(wndTick);
+    wndFlag.classList.toggle('wnd-on', !!cannonShown); // пушку скрыли — флаг тоже
+  } else {
     wndRAF = 0;
     wnd = 0;
     wndFlag.classList.remove('wnd-on');
   }
 }
 function wndStart(sec) {
-  if (prefersReduced) return; // порывы выключены в reduce-motion
+  if (prefersReduced || !cannonShown) return; // порывы только при открытой пушке
   wnd = (Math.random() < 0.5 ? -1 : 1) * (0.008 + Math.random() * 0.014);
+  const t = Math.min(1, Math.max(0, (Math.abs(wnd) - 0.008) / 0.014)); // 0..1 сила порыва
+  wndFlag.style.setProperty('--wa', (4 + t * 9).toFixed(1) + 'deg'); // амплитуда развевания
+  wndFlag.style.setProperty('--wd', (1.5 - t).toFixed(2) + 's'); // слабый машет медленно, сильный — часто
   wndUntil = performance.now() + sec * 1000;
-  wndFlag.classList.toggle('wnd-l', wnd < 0);
+  wndFlag.classList.toggle('wnd-l', wnd < 0); // флаг по направлению ветра
   wndPlace();
   wndFlag.classList.add('wnd-on');
   showToast('🌬 Подул ветер — снежок сносит!', 2400);
@@ -171,7 +177,7 @@ function wndStart(sec) {
 }
 (function wndLoop() { // порывы каждые 45–90с по 15–20с
   setTimeout(() => {
-    if (!document.hidden && !prefersReduced) wndStart(rnd(15, 20));
+    if (!document.hidden && !prefersReduced && cannonShown) wndStart(rnd(15, 20));
     wndLoop();
   }, rnd(45000, 90000));
 })();

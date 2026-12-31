@@ -216,7 +216,7 @@ h1 .cap-o.c2::after { --ball: url("data:image/svg+xml,%3Csvg xmlns='http://www.w
 #shuffle-photos { position: fixed; top: calc(max(12px, 2vh) + 224px); right: max(12px, 2vw); z-index: 61; width: 46px; height: 46px; border-radius: 50%; border: 2px solid #e8b84b; background: rgba(18,18,36,0.78); color: #fff; font-size: 19px; line-height: 1; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,0.55); transition: transform 0.2s ease, box-shadow 0.2s ease; }
 #shuffle-photos:hover { transform: scale(1.1) rotate(180deg); box-shadow: 0 0 16px rgba(255,215,0,0.55); }
 #reveal-cannon:hover { transform: scale(1.1); box-shadow: 0 0 16px rgba(255,215,0,0.55); }
-#cannon-zone { position: fixed; right: max(10px, 2vw); bottom: max(72px, 10vh); z-index: 60; pointer-events: none; opacity: 0; transform: translateY(28px) scale(0.92); transition: opacity 0.35s ease, transform 0.35s ease; }
+#cannon-zone { position: fixed; right: max(10px, 2vw); bottom: max(12px, 2vh); z-index: 60; pointer-events: none; opacity: 0; transform: translateY(28px) scale(0.92); transition: opacity 0.35s ease, transform 0.35s ease; }
 #cannon-zone.shown { opacity: 1; transform: none; }
 #cannon { pointer-events: auto; cursor: grab; touch-action: none; width: clamp(190px, 21vw, 310px); user-select: none; -webkit-user-select: none; }
 #cannon:active { cursor: grabbing; }
@@ -224,7 +224,7 @@ h1 .cap-o.c2::after { --ball: url("data:image/svg+xml,%3Csvg xmlns='http://www.w
 #power-meter { position: absolute; right: calc(100% + 10px); top: auto; bottom: 0; width: 12px; height: 66px; border: 2px solid #e8b84b; border-radius: 7px; background: rgba(0,0,0,0.5); overflow: hidden; pointer-events: none; opacity: 0; transition: opacity 0.2s ease; }
 #cannon.charging #power-meter { opacity: 1; }
 #power-fill { position: absolute; bottom: 0; width: 100%; height: 0%; background: linear-gradient(180deg, #ffe066, #ff6b6b); }
-#cannon-hint { position: absolute; right: 0; top: 100%; width: max-content; max-width: 100%; text-align: right; line-height: 1.25; font-size: 0.72rem; color: #ddd; text-shadow: 0 1px 3px rgba(0,0,0,0.85); pointer-events: none; animation: hint-fade 1.5s ease-in-out infinite; transition: opacity 0.4s ease; }
+#cannon-hint { position: absolute; right: 0; top: auto; bottom: 100%; margin-bottom: 6px; width: max-content; max-width: 100%; text-align: right; line-height: 1.25; font-size: 0.72rem; color: #ddd; text-shadow: 0 1px 3px rgba(0,0,0,0.85); pointer-events: none; animation: hint-fade 1.5s ease-in-out infinite; transition: opacity 0.4s ease; }
 @keyframes hint-fade { 0%,100% { opacity: 0.6; } 50% { opacity: 1; } }
 #gift-cutout.gift-hit .gift-ring { opacity: 1 !important; border-color: #fff; border-style: solid; }
 #lightbox { position: fixed; inset: 0; z-index: 150; background: rgba(4, 4, 12, 0.88); display: none; align-items: center; justify-content: center; cursor: zoom-out; }
@@ -484,7 +484,7 @@ html.loading, html.loading body { overflow: hidden; }
   #tour-btn { right: 262px; }
   #top-plate { top: -180px; padding: 60px 8px 6px; }
   #top-plate.show { top: 0; }
-  #cannon-zone { right: 12px; bottom: 72px; }
+  #cannon-zone { right: 12px; bottom: 12px; }
   #cannon { width: 170px; }
   #cannon-hint { top: auto; bottom: 100%; margin-bottom: 6px; font-size: 0.68rem; }
   #snowman { width: clamp(84px, 24vw, 120px); }
@@ -496,7 +496,7 @@ html.loading, html.loading body { overflow: hidden; }
 @media (max-height: 500px) and (min-width: 701px) {
   main { padding: 16px 72px 40px 190px; }
   #headline { font-size: 2.2rem; }
-  #cannon-zone { right: 12px; bottom: 72px; }
+  #cannon-zone { right: 12px; bottom: 12px; }
   #cannon { width: 170px; }
   #cannon-hint { top: auto; bottom: 100%; margin-bottom: 6px; }
 }
@@ -1866,9 +1866,9 @@ function setBarrel() {
 function aimAt(cx, cy) {
   const p = pivotPoint();
   let deg = Math.atan2(cy - p.y, cx - p.x) * 180 / Math.PI;
-  if (deg > -10 && deg <= 90) deg = -10;
-  else if (deg > 90) deg = -170;
-  cannonAngle = Math.max(-170, Math.min(-10, deg));
+  if (deg > 0 && deg <= 90) deg = 0;      // цель ниже горизонта справа — ствол горизонтально вправо
+  else if (deg > 90) deg = -180;          // ниже горизонта слева — горизонтально влево
+  cannonAngle = Math.max(-180, Math.min(0, deg)); // полный разворот 180°: и снеговик слева, и всё справа
   setBarrel();
 }
 function updatePowerFromMouse(cx, cy) {
