@@ -21,6 +21,9 @@ html, body { height: 100%; font-family: system-ui, -apple-system, BlinkMacSystem
 .block { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; background: var(--lilac); text-align: center; padding: clamp(12px, 2.5vh, 24px) clamp(10px, 3vw, 28px); }
 .l1 { font-size: 31px; color: #f6d98a; font-weight: 700; letter-spacing: 0.02em; text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65); }
 .tx { font-size: 19px; line-height: 1.45; margin-top: 12px; text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6); }
+.vk { display: inline-flex; align-items: center; gap: 12px; margin-top: clamp(14px, 2.6vh, 22px); padding: 8px 26px 8px 10px; font-size: clamp(20px, 2.6vw, 28px); font-weight: 700; line-height: 1.2; color: #fff; text-decoration: none; background: linear-gradient(135deg, #2787f5, #0077ff); border-radius: 999px; box-shadow: 0 4px 18px rgba(0, 119, 255, 0.5), inset 0 0 0 2px rgba(255, 255, 255, 0.25); text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35); transition: transform 0.15s ease, box-shadow 0.15s ease; }
+.vk:hover { transform: translateY(-2px); box-shadow: 0 6px 22px rgba(0, 119, 255, 0.65), inset 0 0 0 2px rgba(255, 255, 255, 0.35); }
+.vk-ico { display: grid; place-items: center; flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #fff; color: #0077ff; font-size: 0.85em; font-weight: 800; letter-spacing: -0.03em; }
 @media (prefers-reduced-motion: reduce) {
   #snow-canvas { display: none !important; }
 }
@@ -32,6 +35,7 @@ html, body { height: 100%; font-family: system-ui, -apple-system, BlinkMacSystem
 <main class="block">
   <div class="l1">❤ С НОВЫМ ГОДОМ И РОЖДЕСТВОМ ХРИСТОВЫМ ❤</div>
   <p class="tx">Дорогие друзья!<br>Наш социальный образовательный проект «Солнечный мир» поздравляет вас с праздником. Мы желаем здоровья, любви и хорошего настроения вам и вашим близким.<br>Будьте счастливы ❤</p>
+  <a class="vk" href="https://vk.ru/worldsunpeople" target="_blank" rel="noopener" aria-label="Мы во ВКонтакте — vk.ru/worldsunpeople"><span class="vk-ico" aria-hidden="true">VK</span>vk.ru/worldsunpeople</a>
 </main>
 <script>
 const canvas = document.getElementById('snow-canvas');
