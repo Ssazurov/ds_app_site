@@ -1919,7 +1919,7 @@ function fire(pw) {
 
 // --- БОНУСЫ: множители очков ---
 let mult = 1, multUntil = 0, multTimer = null, goldTimer = null, smHits = 0, smBubbleTimer = null;
-const SM_PHRASES = ['Эй! По поздравлению бейте!', 'Ай, холодно!', 'Я мирный снеговик!', 'За это мстить!', 'Ой… моя морковка!'];
+const SM_PHRASES = ['Эй! По поздравлению бейте!', 'Ай, холодно!', 'Я мирный снеговик!', 'За это мстить!', 'Ой… моя морковка!', 'Хи-хи, щекотно!', 'Я, между прочим, ручная работа!', 'Ой, ведёрко съехало!', 'Снег на голове — это стиль!', 'Ай, ну вы даёте!'];
 function multiplier() { return performance.now() < multUntil ? mult : 1; }
 function showToast(text, ms) {
   let t = document.getElementById('fx-toast');
@@ -2543,5 +2543,6 @@ if (document.readyState === 'loading') {
   window.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('open')) closeShare(); });
 })();
 </script>
+<script src="game2.js"></script>
 </body>
 </html>
