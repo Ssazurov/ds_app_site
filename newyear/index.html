@@ -1508,17 +1508,21 @@ function shuffleArray(arr) {
   }
   return a;
 }
-// our gallery: random order at every load, the gift photo hides in the second ten, never first
+// our gallery: random order at every load, the main target hides in the first ten (hundreds of photos — it must be findable)
+function giftToFrontTen() {
+  photoList = photoList.filter(n => n !== giftName);
+  const at = Math.floor(Math.random() * Math.min(10, photoList.length));
+  photoList.splice(Math.min(at, photoList.length), 0, giftName);
+  GIFT.photo = Math.max(0, photoList.indexOf(giftName));
+}
 async function applyManifestPhotos() {
   customMode = false;
   photoList = await loadPhotos();
   GIFT.photo = 0;
   giftName = photoList[GIFT.photo] || null;
   if (giftName && photoList.length > 1) {
-    photoList = shuffleArray(photoList).filter(n => n !== giftName);
-    const at = photoList.length >= 11 ? 10 + Math.floor(Math.random() * 10) : Math.floor(photoList.length / 2);
-    photoList.splice(Math.min(at, photoList.length), 0, giftName);
-    GIFT.photo = photoList.indexOf(giftName);
+    photoList = shuffleArray(photoList);
+    giftToFrontTen();
   }
   renderCollage(photoList);
 }
@@ -1526,7 +1530,7 @@ shufflePhotos.addEventListener('click', () => {
   if (photoList.length < 2) return;
   photoList = shuffleArray(photoList);
   if (!customMode) {
-    GIFT.photo = Math.max(0, photoList.indexOf(giftName));
+    giftToFrontTen();
     snowballs.length = 0; // thrown snowballs are erased on shuffle
     clearStuck();
   }
@@ -1944,7 +1948,7 @@ function fire(pw) {
 
 // --- БОНУСЫ: множители очков ---
 let mult = 1, multUntil = 0, multTimer = null, goldTimer = null, smHits = 0, smBubbleTimer = null;
-const SM_PHRASES = ['Эй! По поздравлению бейте!', 'Ай, холодно!', 'Я мирный снеговик!', 'За это мстить!', 'Ой… моя морковка!', 'Хи-хи, щекотно!', 'Я, между прочим, ручная работа!', 'Ой, ведёрко съехало!', 'Снег на голове — это стиль!', 'Ай, ну вы даёте!'];
+const SM_PHRASES = ['Эй! По главной мишени бейте!', 'Ай, холодно!', 'Я мирный снеговик!', 'За это мстить!', 'Ой… моя морковка!', 'Хи-хи, щекотно!', 'Я, между прочим, ручная работа!', 'Ой, ведёрко съехало!', 'Снег на голове — это стиль!', 'Ай, ну вы даёте!'];
 function multiplier() { return performance.now() < multUntil ? mult : 1; }
 function showToast(text, ms) {
   let t = document.getElementById('fx-toast');
@@ -1996,7 +2000,7 @@ function hitSnowman(b) { // снеговик защищает поздравле
   }
   smHits++;
   if (smHits % 3 === 0) {
-    smBubble('Сдаюсь! Попадания по поздравлению ×2 — 20 секунд!', 4200);
+    smBubble('Сдаюсь! Попадания по главной мишени ×2 — 20 секунд!', 4200);
     window.smPauseThrowUntil = performance.now() + 20000; // снеговик перестаёт бросать, пока «сдался»
     setMultiplier(2, 20000, '×2! Снеговик сдался — 20 секунд двойных очков!');
   } else {

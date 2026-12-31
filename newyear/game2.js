@@ -272,11 +272,11 @@ function shlLower() {
     setTimeout(shlLoop, rnd(25000, 40000));
   }, 20000);
 })();
-function hopMove() { // подарок перелетает на соседнее фото (влево/вправо по кругу)
+function hopMove() { // главная мишень перелетает на соседнее фото (влево/вправо, всегда в первой десятке)
   if (!cannonShown || customMode || document.hidden || couponModal.classList.contains('open')) return false;
-  const n = photoList.length;
-  if (!n) return false;
-  const newIdx = (GIFT.photo + (Math.random() < 0.5 ? -1 : 1) + n) % n;
+  const top = Math.min(10, photoList.length);
+  if (top < 2 || GIFT.photo >= top) return false;
+  const newIdx = (GIFT.photo + (Math.random() < 0.5 ? -1 : 1) + top) % top;
   const oldFrame = frames[GIFT.photo], newFrame = frames[newIdx];
   const hs = document.getElementById('gift-hotspot');
   if (!oldFrame || !newFrame || !hs || newFrame === oldFrame) return false;
@@ -287,7 +287,7 @@ function hopMove() { // подарок перелетает на соседне�
   GIFT.photo = newIdx;
   giftName = photoList[newIdx];
   positionGiftHotspot();
-  showToast('🎯 Поздравление перелетело на соседнее фото!', 2600);
+  showToast('🎯 Главная мишень перелетела на соседнее фото!', 2600);
   return true;
 }
 (function hopLoop() {
