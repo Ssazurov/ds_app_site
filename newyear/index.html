@@ -19,8 +19,8 @@
     в api/game.php (файл game-data.json рядом с кодом); на статике — localStorage, только для себя.
     Бонусы: 3 снежка по снеговику — он сдаётся (×2 на 20 сек); раз в 30-80 сек летит золотая снежинка —
     сбейте своей (×5 на минуту).
-  СВОИ ФОТО: кнопка 📁 в правом верхнем углу — выбрать папку на диске, фото подставятся в коллаж вместо
-    наших. Опция «включая поддиректории» (выключена по умолчанию), кнопка «Сбросить» возвращает наши фото.
+  СВОИ ФОТО: кнопка 📁 в правом верхнем углу — выбрать папку (на телефоне — фото из галереи), фото подставятся
+    в коллаж вместо наших. Опция «включая поддиректории» (выключена по умолчанию), кнопка «Сбросить» возвращает наши фото.
   МУЗЫКА: кнопка 🎵 под рейтингом включает/выключает бесконечный синтез Jingle Bells (челеста + бубенцы +
     арфа, Web Audio API, без аудиофайлов, +6 полутонов от исходной тональности). Купонная метка на фото —
     прицел (SVG-крестик).
@@ -377,10 +377,10 @@ html.loading, html.loading body { overflow: hidden; }
   <div class="um-box">
     <button id="um-close" aria-label="Закрыть">✕</button>
     <h2>Свои фотографии</h2>
-    <p class="um-desc">Выберите папку на вашем устройстве — все фото из неё появятся в коллаже вместо наших. Сердечки-лайки показываются только для фото из нашей галереи.</p>
+    <p class="um-desc">Выберите папку или фото на вашем устройстве — они появятся в коллаже вместо наших. Сердечки-лайки показываются только для фото из нашей галереи.</p>
     <label class="um-opt"><input type="checkbox" id="um-recursive">включая поддиректории</label>
     <div class="um-row">
-      <button id="um-pick" type="button">Выбрать папку…</button>
+      <button id="um-pick" type="button">Выбрать папку или фото…</button>
       <button id="um-reset" type="button">Сбросить</button>
     </div>
     <p id="um-status"></p>
@@ -1529,19 +1529,18 @@ umInput.addEventListener('change', () => {
   const imgs = [...umInput.files].filter(f => /\.(jpe?g|png|webp|gif)$/i.test(f.name))
     .filter(f => rec || (f.webkitRelativePath || f.name).split('/').length <= 2);
   if (!imgs.length) { umStatus.textContent = 'Фото в выбранной папке не найдены'; umInput.value = ''; return; }
-  usePhotos(imgs.map(f => URL.createObjectURL(f)),
-    'Загружено фото: ' + imgs.length + (rec ? ' (включая поддиректории)' : ' (только выбранная папка)'));
+  usePhotos(imgs.map(f => URL.createObjectURL(f)));
   umInput.value = '';
   closeUpload();
 });
 document.getElementById('um-reset').addEventListener('click', () => {
-  usePhotos(null, '');
+  usePhotos(null);
   closeUpload();
 });
-function usePhotos(list, statusText) {
+function usePhotos(list) {
   customUrls.forEach(u => URL.revokeObjectURL(u));
   customUrls = [];
-  umStatus.textContent = statusText;
+  umStatus.textContent = '';
   if (list && list.length) {
     customMode = true;
     customUrls = list;
@@ -1559,8 +1558,11 @@ const likeState = { counts: {}, mine: new Set() };
 let myUid = '';
 (function () {
   const m = document.cookie.match(/(?:^|;\s*)nyuid=([^;]+)/);
+  let saved = '';
+  try { saved = localStorage.getItem('nyuid') || ''; } catch (e) {}
   myUid = m ? decodeURIComponent(m[1])
-    : (crypto.randomUUID ? crypto.randomUUID() : 'u' + Date.now().toString(36) + Math.random().toString(36).slice(2));
+    : saved || (crypto.randomUUID ? crypto.randomUUID() : 'u' + Date.now().toString(36) + Math.random().toString(36).slice(2));
+  try { localStorage.setItem('nyuid', myUid); } catch (e) {} // копия на случай, если браузер очистит cookie
   document.cookie = 'nyuid=' + encodeURIComponent(myUid) + '; Max-Age=31536000; Path=' +
     location.pathname.replace(/[^/]*$/, '/') + '; SameSite=Lax';
 })();
@@ -2069,6 +2071,14 @@ function gameFetch(opts) {
     ? fetch('api/game.php', { method: 'POST', body: new URLSearchParams({ uid: myUid, ...opts }) })
     : fetch('api/game.php?uid=' + encodeURIComponent(myUid), { cache: 'no-store' });
 }
+function hasProfile() { return !!(player.name || player.surname || player.city); }
+function loadLocal() {
+  try { Object.assign(player, JSON.parse(localStorage.getItem('nyplayer') || '{}')); } catch (e) {}
+}
+function saveLocal() {
+  try { localStorage.setItem('nyplayer', JSON.stringify(player)); } catch (e) {}
+}
+loadLocal();
 function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
 function playerLabel(p) {
   const fio = [p.name, p.surname].map(s => (s || '').trim()).filter(Boolean).join(' ');
@@ -2077,26 +2087,32 @@ function playerLabel(p) {
 }
 async function registerHit() { // снежок попал в купон: очки с активным множителем (×2/×5)
   const n = multiplier();
+  loadLocal();
   player.hits += n;
+  saveLocal();
   if (n > 1) showToast('+' + n + ' очков!', 2200);
   try {
     const r = await gameFetch({ act: 'hit', n });
-    if (!r.ok) throw 0;
-  } catch (e) {
-    try { localStorage.setItem('nyplayer', JSON.stringify(player)); } catch (err) {}
-  }
+  } catch (e) {} // локальная копия уже сохранена
 }
 async function gameLoad() {
+  loadLocal();
   try {
     const r = await gameFetch(null);
     if (!r.ok) throw 0;
-    const j = await r.json();
+    let j = await r.json();
+    const me = j.me;
+    // профиль этого браузера главный: если на сервере его нет или он другой — отправляем заново
+    if (hasProfile() && ['name', 'surname', 'city'].some(k => (me[k] || '') !== (player[k] || ''))) {
+      const s = await gameFetch({ act: 'profile', name: player.name, surname: player.surname, city: player.city });
+      if (s.ok) j = await s.json();
+    }
     Object.assign(player, {
       name: j.me.name || '', surname: j.me.surname || '', city: j.me.city || '', hits: +j.me.hits || 0
     });
+    saveLocal();
     return { online: true, top: Array.isArray(j.top) ? j.top : [] };
   } catch (e) { // статика без PHP: только свои данные из localStorage
-    try { Object.assign(player, JSON.parse(localStorage.getItem('nyplayer') || '{}')); } catch (err) {}
     return { online: false, top: [{ ...player }] };
   }
 }
@@ -2110,15 +2126,35 @@ async function renderTop() {
       '</span>' + esc(label) + '</td><td>' + p.hits + '</td></tr>';
   }).join('') : '<tr><td colspan="2" style="text-align:center;color:#9a94b8">Рейтинг пуст — сделайте первый бросок!</td></tr>';
 }
+const rmForm = rmName.parentElement;
+const rmWho = document.createElement('p');
+rmForm.before(rmWho);
+let rmEditing = false;
+function showProfile() {
+  const known = hasProfile() && !rmEditing;
+  rmForm.style.display = known ? 'none' : '';
+  rmWho.style.display = known ? '' : 'none';
+  if (!known) return;
+  rmWho.innerHTML = 'Вы в рейтинге: <b>' + esc(playerLabel(player)) + '</b> <button type="button">Изменить</button>';
+  rmWho.querySelector('button').onclick = () => { rmEditing = true; showProfile(); };
+}
 function openRating() {
   ratingModal.classList.add('open');
   ratingModal.setAttribute('aria-hidden', 'false');
   rmName.value = player.name;
   rmSurname.value = player.surname;
   rmCity.value = player.city;
+  rmEditing = false;
+  showProfile();
   rmMine.textContent = 'Загрузка…';
   rmTable.innerHTML = '';
-  renderTop();
+  renderTop().then(() => {
+    if (rmForm.contains(document.activeElement)) return; // человек уже печатает
+    rmName.value = player.name;
+    rmSurname.value = player.surname;
+    rmCity.value = player.city;
+    showProfile();
+  });
 }
 function closeRating() {
   ratingModal.classList.remove('open');
@@ -2132,16 +2168,18 @@ rmSave.addEventListener('click', async () => {
   player.surname = rmSurname.value.trim().slice(0, 40);
   player.city = rmCity.value.trim().slice(0, 40);
   const ok = player.name || player.surname;
+  saveLocal();
   try {
     const r = await gameFetch({ act: 'profile', name: player.name, surname: player.surname, city: player.city });
-    if (!r.ok) throw 0;
-  } catch (e) {
-    try { localStorage.setItem('nyplayer', JSON.stringify(player)); } catch (err) {}
-  }
+  } catch (e) {} // локальная копия уже сохранена
+  rmEditing = false;
+  showProfile();
   rmSave.textContent = ok ? 'Сохранено ✓' : 'Сохранено (как Гость)';
   setTimeout(() => { rmSave.textContent = 'Сохранить'; }, 1600);
   renderTop();
 });
+
+gameLoad(); // при открытии страницы синхронизируем профиль
 
 // --- ЗАГОЛОВОК: гирлянды на заглавных + плашка при прокрутке ---
 (function () {
